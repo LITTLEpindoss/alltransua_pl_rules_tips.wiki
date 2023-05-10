@@ -24,7 +24,7 @@ Tłumaczenie oficjalnych zasad ATU. Numery referencyjne z nich są dodawane prze
 * Infrastruktura kolejowa.
 * Pojazdy wodne w jakimkolwiek formacie innym niż regularny miejski transport pasażerski w rozumieniu prawa.
 
-(1.5.) Treści niebędące tematem serwisu mogą być publikowane w serwisie tylko w przypadkach, gdy jest to uzasadnione fabułą lub innymi okolicznościami i w żadnym wypadku nie są tworzone profile dla tego transportu w zakładce "Flota".
+(1.5.) Treści niebędące tematem serwisu mogą być publikowane w serwisie tylko w przypadkach, gdy jest to uzasadnione fabułą lub innymi okolicznościami i w żadnym wypadku nie są tworzone profile dla tego pojazdu w zakładce "Flota".
 
 ## Fabuła zdjęć
 

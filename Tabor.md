@@ -41,10 +41,10 @@ Nie wskazujemy w ewidencji pośrednich właścicieli tymczasowych (sprzedawcy, i
 
 W idealnej sytuacji wszystkie transfery pomiędzy oddziałami/zajezdniami/przedsiębiorstwami powinny być wprowadzane do bazy danych.
 
-Jednak w rzeczywistości rozumiemy, że nie zawsze jest to konieczne i możliwe. W związku z tym postanowiono stworzyć próg czasu przebywania pojazdu w oddziałe/zakładzie – co najmniej 1 miesiąc.
+Jednak w rzeczywistości rozumiemy, że nie zawsze jest to konieczne i możliwe. W związku z tym postanowiono stworzyć próg czasu przebywania pojazdu w oddziale/zakładzie – co najmniej 1 miesiąc.
 Oczywiście nie jest zabronione dodawanie całej historii bez wyjątku w postaci osobnych rekordów profilu, ale zaleca się uwzględnienie ustalonego progu ujednolicenia bazy na terenie całego kraju, a także unikanie profili z dziesiątkami rekordów (np. w przypadku testowców).
 
-Aby nie stracić informacji o krótkim pobycie transportu w jakimś przedsiębiorstwie, w profilu znajduje się pole [Funkcje, historia, notatki](#funkcje-historia-notatki)
+Aby nie stracić informacji o krótkim pobycie pojazdu w jakimś przedsiębiorstwie, w profilu znajduje się pole [Funkcje, historia, notatki](#funkcje-historia-notatki)
 
 ## Numer fabryczny, VIN i fabryki
 
@@ -57,7 +57,7 @@ Dla każdej daty wybieramy najdokładniejszą, zaczynając od pełnej daty (dzie
 ### Od
 
 Tutaj wpisujemy datę:
-- przeniesienie transportu do przedsiębiorstwa (poprzez odpowiednie zlecenie/akt przyjęcia-przekazania), lub w przypadku braku:
+- przeniesienie pojazdu do przedsiębiorstwa (poprzez odpowiednie zlecenie/akt przyjęcia-przekazania), lub w przypadku braku:
 - rejestracji państwowej/dostawy (co było później), lub:
 - oddania do eksploatacji (odpowiedni dokument), albo:
 - pierwszego pojawienia się na linii
@@ -65,7 +65,7 @@ Tutaj wpisujemy datę:
 ### Do
 
 Tutaj wpisujemy datę:
-- wykreślenie transportu z przedsiębiorstwa (odpowiednim aktem), lub w przypadku braku:
+- wykreślenie pojazdu z przedsiębiorstwa (odpowiednim aktem), lub w przypadku braku:
 - wykreślenia z rejestracji państwowej lub:
 - wywieźenia pojazdu z terenu firmy na złom, lub:
 - jego faktycznego złomowania na złomowisku, lub

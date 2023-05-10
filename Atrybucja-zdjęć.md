@@ -82,7 +82,7 @@ Nazwy stacji, peronów itp. w innych krajach należy podawać zgodnie z pisowni�
 
 ## Obiekty na zdjęciu
 
-(7.5.) Nie zapomnij odznaczyć „Tablice rejestracyjne są zgodne z miastem na zdjęciu” w przypadku, gdy pojazd na zdjęciu jest przypisany do zajezdni w innym mieście/gminie niż na zdjęciu. Jednocześnie nie zapominaj, że transport na stronie jest przypisany do zajezdni, a nie do prawnego miejsca rejestracji właściciela, dlatego w przypadku dodania zdjęcia **NIE** przez profil pojazdu, ale przez **strona główna** - uważaj przy wyszukiwaniu konkretnego pojazdu, aby nie stworzyć duplikatu już istniejącego.
+(7.5.) Nie zapomnij odznaczyć „Tablice rejestracyjne są zgodne z miastem na zdjęciu” w przypadku, gdy pojazd na zdjęciu jest przypisany do zajezdni w innym mieście/gminie niż na zdjęciu. Jednocześnie nie zapominaj, że pojazd na stronie jest przypisany do zajezdni, a nie do prawnego miejsca rejestracji właściciela, dlatego w przypadku dodania zdjęcia **NIE** przez profil pojazdu, ale przez **strona główna** - uważaj przy wyszukiwaniu konkretnego pojazdu, aby nie stworzyć duplikatu już istniejącego.
 
 *Zobacz także: [Temat zdjęć](./Zdjęcia#temat)*
 

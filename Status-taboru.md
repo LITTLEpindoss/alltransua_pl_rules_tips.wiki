@@ -1,6 +1,6 @@
 ## Stan
 
-- Nowy - transport jest nowy i nigdy nie był używany przez żadne przedsiębiorstwo (zwykle dotyczy nowego sprzętu, który nie był jeszcze na linii)
+- Nowy - nowy i nigdy nie był używany przez żadne przedsiębiorstwo (zwykle dotyczy nowego sprzętu, który nie był jeszcze na linii)
 
 - Nieużywany w tym przedsiębiorstwie – używany pojazd, który został przeniesiony z innego działu/przedsiębiorstwa i który jeszcze nie był eksploatowany w tym przedsiębiorstwie
 
@@ -20,7 +20,7 @@
 
 - Zmiana danych w ramach oddziału – np. zmiana numeracji w ramach zajezdni, czy zmiana przeznaczenia pojazdu (np. przeróbka na służbowy lub historyczny)
 
-- Nie wiadomo – gdy nie mogłeś znaleźć w Internecie informacji o aktualnym stanie transportu (np. jeśli zdjęcie zostało zrobione w innym kraju o jakim istnieje bardzo niewiele zasobów i źródeł informacji)
+- Nie wiadomo – gdy nie mogłeś znaleźć w Internecie informacji o aktualnym stanie pojazdu (np. jeśli zdjęcie zostało zrobione w innym kraju o jakim istnieje bardzo niewiele zasobów i źródeł informacji)
 
 - Skradziony - przypadku, gdy pojazd nie zniknął tak po prostu, ale wiadomo o jego kradzieży (na przykład zostało złożone zawiadomienie na policji lub oświadczenie osoby uprawnionej o tym zostało utrwalone w mediach).
 
@@ -37,7 +37,7 @@ Jeżeli w wyniku agresji militarnej flota znajdzie się pod okupacją, możliwe 
 
 - Serwisowy - np. techniczny lub transport pracowników firmy/huty
 
-- Historyczny - transport zabytkowy
+- Historyczny - pojazd zabytkowy
 
 - Edukacyjny - nauka jazdy
 
@@ -49,7 +49,7 @@ Jeżeli w wyniku agresji militarnej flota znajdzie się pod okupacją, możliwe 
 
 ### Bez tworzenia osobnego wpisu
 
-Zmieniamy następujące stany transportu dla bieżącego rekordu profilu, czyli NIE tworzymy nowego:
+Zmieniamy następujące stany pojazdu dla bieżącego rekordu profilu, czyli NIE tworzymy nowego:
 
 - "Nowy" i zmiana go na inne statusy na tej liście
 - "Nieużywany w tym przedsiębiorstwie" i zmiana go na inne statusy na tej liście
@@ -68,7 +68,7 @@ Dla następujących stanów datę uzyskania tego statusu zapisujemy w dacie koń
 
 ![Skasowany](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/blob/dev/Tabor/Misc/skasowany.png)
 
-W innych przypadkach (np. okresy kiedy transport nie działał z przyczyn technicznych) możesz określić w polu [Funkcje, historia, notatki](./Tabor#funkcje-historia-notatki)
+W innych przypadkach (np. okresy kiedy pojazd nie działał z przyczyn technicznych) możesz określić w polu [Funkcje, historia, notatki](./Tabor#funkcje-historia-notatki)
 
 ### Z tworzeniem osobnego wpisu
 
@@ -78,7 +78,7 @@ Tworzymy nowy rekord profilu w przypadku zmiany stanu na:
 - "Zmiana miasta lub przedsiębiorstwa"
 - "Przekazany w ramach przedsiębiorstwa"
 - "Zmiana danych w ramach oddziału"
-- zmiana przeznaczenia transportu ("[Celu](#Cel)" transportu)
+- zmiana przeznaczenia pojazdu ("[Celu](#Cel)" pojazdu)
 
 ![Przykład transferów](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/blob/dev/Tabor/Misc/transfers.png)
 
