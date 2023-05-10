@@ -70,7 +70,7 @@ Dla następujących stanów datę uzyskania tego statusu zapisujemy w dacie koń
 
 ![Skasowany](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/blob/dev/Tabor/Misc/skasowany.png)
 
-W innych przypadkach (np. okresy kiedy transport nie działał z przyczyn technicznych) możesz określić w polu [Funkcje, historia, notatki](./Readme.md#funkcje-historia-notatki)
+W innych przypadkach (np. okresy kiedy transport nie działał z przyczyn technicznych) możesz określić w polu [Funkcje, historia, notatki](./Tabor#funkcje-historia-notatki)
 
 ### Z tworzeniem osobnego wpisu
 
