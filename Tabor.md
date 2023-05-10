@@ -17,7 +17,7 @@ Oficjalne, dodawanie szczegółów do bazy danych jest zadaniem redaktorów. Jed
 
 Przy wyborze modelu pojazdu prosimy o zwrócenie uwagi na to, którą pozycję wybieramy z listy, ponieważ czasami nazwy rodzin modeli pokrywają się z nazwami samych modeli.
 
-![Wybor modelu](./Misc/choose_model.png)
+![Wybor modelu](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/blob/dev/Tabor/Misc/choose_model.png)
 
 Nazwy rodziny modeli należy używać tylko wtedy, gdy nie znasz dokładnej modyfikacji lub gdy ta modyfikacja nie istnieje w bazie danych.
 
