@@ -28,4 +28,4 @@ Wpis (w profilu) - podmiot, który reprezentuje ważny moment w historii taboru 
 
 ## Zrodła informacji
 
-Znajdziesz [tutaj]("./Zrodła informacji")
+Znajdziesz [tutaj](./Zrodła-informacji)
