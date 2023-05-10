@@ -2,7 +2,7 @@
 
 Tworząc nową jednostkę taboru można wybrać jeden z dwóch rodzajów prezentacji formularzy: uproszczony (standardowy) i pełny.
 
-![Tryb uproszczony](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/Tabor/Misc/short_create_tabor.png)
+![Tryb uproszczony](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/tree/dev/Tabor/Misc/short_create_tabor.png)
 
 ![Tryb pełny](./Misc/long_create_tabor.png)
 
