@@ -37,7 +37,7 @@ Nie wskazujemy w ewidencji pośrednich właścicieli tymczasowych (sprzedawcy, i
 
 *Zobacz także: [Jak ustalać transfery między oddziałami](./Źródła-informacji#jak-ustalać-transfery-między-oddziałami)*
 
-*Zobacz także: [Zmiana statusu](./Status-taboru#zmiana-statusu)*
+*Zobacz także: [Zmiana statusu](./Status-pojazdu#zmiana-statusu)*
 
 W idealnej sytuacji wszystkie transfery pomiędzy oddziałami/zajezdniami/przedsiębiorstwami powinny być wprowadzane do bazy danych.
 
@@ -73,7 +73,7 @@ Tutaj wpisujemy datę:
 
 ## Status pojazdu
 
-Wszystkie informacje o statusie znajdują się w oddzielnym [pliku](./Status-taboru).
+Wszystkie informacje o statusie znajdują się w oddzielnym [pliku](./Status-pojazdu).
 
 ## Notatka
 
@@ -89,7 +89,7 @@ Jeśli wszystkie niezbędne informacje nie mieszczą się w tym polu, to można 
 
 ## Funkcje, historia, notatki
 
-*Zobacz także: [Zmiana statusu](./Status-taboru#zmiana-statusu)*
+*Zobacz także: [Zmiana statusu](./Status-pojazdu#zmiana-statusu)*
 
 To pole jest przeznaczone przede wszystkim do wyświetlania momentów historii, które nie są wyświetlane jako osobne wpisy profilu zgodnie z zasadami serwisu lub opisanych w tym Repo.
 
@@ -99,7 +99,7 @@ Innym przykładem może być historia transferów transportowych:
 - między przedsiębiorstwami, w których przebywał krócej niż miesiąc (np. „wycieczki” egzemplarzów testowych po kraju).
 - historia z innych regionów/krajów, w których redaktor nie ma uprawnień do dodawania wpisów.
 
-Kolejnym przykładem są statystyki transportowe. Więcej na ten temat można przeczytać w [tym](./Status-taboru) pliku.
+Kolejnym przykładem są statystyki transportowe. Więcej na ten temat można przeczytać w [tym](./Status-pojazdu) pliku.
 
 W tym polu można również wpisać inne opcjonalne informacje, takie jak kolor autobusu, jego status prawny (prawdziwy właściciel (bank itp.)), informacje statystyczne (np. "12. zmodernizowany tramwaj tego typu w zajezdni Lipiny") itp. Ważne jest, aby trzymać się ram zdrowego rozsądku i czystości tego pola, aw niektórych przypadkach powstrzymać się od dodawania pewnych niezbyt ważnych informacji.
 
