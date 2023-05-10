@@ -1,5 +1,3 @@
-# Zrodła informacji
-
 **Zastrzeżenie.** Wszystkie źródła informacji, których używasz do wypełnienia bazy danych, muszą być dostępne do wolnego kopiowania lub należy uzyskać zgodę właściciela danych na ich wykorzystanie.
 
 ## Jak ustalać transfery między oddziałami
