@@ -1,5 +1,3 @@
-# Status taboru
-
 ## Stan
 
 - Nowy - transport jest nowy i nigdy nie był używany przez żadne przedsiębiorstwo (zwykle dotyczy nowego sprzętu, który nie był jeszcze na linii)
