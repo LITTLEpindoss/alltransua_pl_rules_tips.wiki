@@ -4,19 +4,19 @@ Zbiór zasad i wskazówek dotyczących prowadzenia bazy danych i atrybucji zdję
 
 [**Oficjalne zasady ATU**](./Zdj%C4%99cia)
 
-[Atrybucjia zdjęć](./Atrybucja-zdjęć)
+[Atrybucja zdjęć](./Atrybucja-zdjęć)
 
 [Tabor](./Tabor)
 
 [Status taboru](./Status_taboru)
 
-[VIN-codes itp](./VINs_producers_etc)
+[VIN-codes itp.](./VINs_producers_etc)
 
 [Przedsiębiorstwa](./Przedsi%C4%99biorstwa)
 
 ## Geografia Polski na ATU
 
-Na tej stronie mamy pełną geografię Polski. Dzieli się na trzy poziomy główne i jeden dodatkowy - kraj, województwa, miasta/gminy i miejsca wykonywania zdjęć. Gmina lub miasto to najniższy poziom w podstawowej hierarchii. W przypadku gminy, miejscowosci powinniśmy podać w miejscu wykonywania zdjęcia, natomiast w przypadku miasta dzielnicy w ogóle nie określamy. Miasta i gminy miejskie są nazywane tak jak jest. Gminy miejsko-wiejskie i wiejskie mają na początku słowo „Gmina”.
+Na tej stronie mamy pełną geografię Polski. Dzieli się na trzy poziomy główne i jeden dodatkowy - kraj, województwa, miasta/gminy i miejsca wykonywania zdjęć. Gmina lub miasto to najniższy poziom w podstawowej hierarchii. W przypadku gminy, miejscowości powinniśmy podać w miejscu wykonywania zdjęcia, natomiast w przypadku miasta dzielnicy w ogóle nie określamy. Miasta i gminy miejskie są nazywane tak jak jest. Gminy miejsko-wiejskie i wiejskie mają na początku słowo „Gmina”.
 
 ## Terminologia
 
