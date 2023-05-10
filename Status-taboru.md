@@ -31,7 +31,7 @@ Jeżeli w wyniku agresji militarnej flota znajdzie się pod okupacją, możliwe 
 - Nie ma stwierdzenia kradzieży, ale bez działań prawnego właściciela zmieniło się położenie taboru (np. okupanci wywieźli go do innego miasta lub oddali na złom) - „Skradziono”.
 - Nie ma zgłoszenia o kradzieży, a lokalizacja się zmieniła, ale nie wiadomo gdzie - "Zniknął".
 
-## Ceł
+## Cel
 
 - Pasażerski - używany w pracy liniowej na stałe.
 
@@ -78,7 +78,7 @@ Tworzymy nowy rekord profilu w przypadku zmiany stanu na:
 - "Zmiana miasta lub przedsiębiorstwa"
 - "Przekazany w ramach przedsiębiorstwa"
 - "Zmiana danych w ramach oddziału"
-- zmiana przeznaczenia transportu ("[Celu](#ceł)" transportu)
+- zmiana przeznaczenia transportu ("[Celu](#Cel)" transportu)
 
 ![Przykład transferów](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/blob/dev/Tabor/Misc/transfers.png)
 
