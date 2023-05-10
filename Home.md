@@ -4,7 +4,7 @@ Zbiór zasad i wskazówek dotyczących prowadzenia bazy danych i atrybucji zdję
 
 [**Oficjalne zasady ATU**](./Zdj%C4%99cia)
 
-[Atrybucjia zdjęć](./Atrybucja)
+[Atrybucjia zdjęć](./Atrybucja-zdjęć)
 
 [Tabor](./Tabor)
 
