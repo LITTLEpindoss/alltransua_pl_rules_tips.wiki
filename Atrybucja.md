@@ -84,9 +84,9 @@ Nazwy stacji, peronów itp. w innych krajach należy podawać zgodnie z pisowni�
 
 (7.5.) Nie zapomnij odznaczyć „Tablice rejestracyjne są zgodne z miastem na zdjęciu” w przypadku, gdy pojazd na zdjęciu jest przypisany do zajezdni w innym mieście/gminie niż na zdjęciu. Jednocześnie nie zapominaj, że transport na stronie jest przypisany do zajezdni, a nie do prawnego miejsca rejestracji właściciela, dlatego w przypadku dodania zdjęcia **NIE** przez profil pojazdu, ale przez **strona główna** - uważaj przy wyszukiwaniu konkretnego pojazdu, aby nie stworzyć duplikatu już istniejącego.
 
-*Zobacz także: [Temat zdjęć](./Redame.md#temat)*
+*Zobacz także: [Temat zdjęć](./Zdjęcia#temat)*
 
-*Zobacz także: [Fabuła zdjęć](./Redame.md#fabuła-zdjęć)*
+*Zobacz także: [Fabuła zdjęć](./Zdjęcia#fabuła-zdjęć)*
 
 ## Trasa i uwaga o trasie
 
