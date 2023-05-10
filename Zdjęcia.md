@@ -106,7 +106,7 @@ W przypadku braku zdjęć pojazdu w takim stanie lub braku innych zdjęć w ogó
 
 ## Atrybucja
 
-Znajdziesz [tutaj](./Atrybucja.md)
+Znajdziesz [tutaj](./Atrybucja)
 
 ## Moderacja zdjęć
 
