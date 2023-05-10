@@ -35,7 +35,7 @@ Nie wskazujemy w ewidencji pośrednich właścicieli tymczasowych (sprzedawcy, i
 
 ### Przekazania między oddziałami
 
-*Zobacz także: [Jak ustalać transfery między oddziałami](./Zrdo%C5%82a_informacji#jak-ustalac-transfery-miedzy-oddziałami)*
+*Zobacz także: [Jak ustalać transfery między oddziałami](./Zrdo%C5%82a-informacji#jak-ustalac-transfery-miedzy-oddziałami)*
 
 *Zobacz także: [Zmiana statusu](./Status-taboru#zmiana-statusu)*
 
@@ -48,7 +48,7 @@ Aby nie stracić informacji o krótkim pobycie transportu w jakimś przedsiębio
 
 ## Numer fabryczny, VIN i fabryki
 
-Wszystkie informacje o kodach VIN, fabrykach i numerach fabrycznych znajdują się w osobnym [pliku](./VINs_producers_etc).
+Wszystkie informacje o kodach VIN, fabrykach i numerach fabrycznych znajdują się w osobnym [pliku](./Numer-fabryczny-i-VIN).
 
 ## Daty "Od" i "Do"
 
