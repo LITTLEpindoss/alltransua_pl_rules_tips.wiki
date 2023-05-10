@@ -1,5 +1,3 @@
-# Zasady i porady dotyczące przedsiębiorstw
-
 ## Miejsce rejestracji i oddziały
 
 Przede wszystkim musimy stworzyć podmiot prawny. We wszystkich przypadkach powinny być tworzone w miejscu urzędowym, np. z baz danych KRS.
