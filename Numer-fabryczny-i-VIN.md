@@ -1,5 +1,3 @@
-# Numer fabryczny i VIN
-
 ## Numer fabryczny
 
 ### MAN
