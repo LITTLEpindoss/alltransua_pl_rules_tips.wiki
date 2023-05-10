@@ -66,7 +66,7 @@ Nie podawaj międzynarodowych nazw dróg/tras. Jeżeli przez dany odcinek drogi 
 * platforma Kijowska Rusanówka;
 * odcinek Będzin Ksawera - Dąbrowa Górnicza.
 
-Niepożądane wyszczególniać wyścigów ani linii, ponieważ taki podział będzie w większości nieinformacyjny z punktu widzenia systemów transportu miejskiego.
+Niepożądane wyszczególniać wyścigów ani linii, ponieważ taki podział będzie w większości nie informacyjny z punktu widzenia systemów transportu miejskiego.
 
 Nazwy stacji, peronów itp. w innych krajach należy podawać zgodnie z pisownią odpowiednich języków.
 
