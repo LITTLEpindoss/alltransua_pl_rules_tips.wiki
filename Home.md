@@ -24,6 +24,6 @@ Profil taboru - strona wyświetlająca historię i zdjęcie jednego konkretnego 
 
 Wpis (w profilu) - podmiot, który reprezentuje ważny moment w historii taboru (zmiana statusu, przeniesienie do innego miasta/firmy itp.).
 
-## Zrodła informacji
+## Źródła informacji
 
 Znajdziesz [tutaj](./Zrodła-informacji)
