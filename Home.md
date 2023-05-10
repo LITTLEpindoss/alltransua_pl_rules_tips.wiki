@@ -4,17 +4,17 @@ Zbiór zasad i wskazówek dotyczących prowadzenia bazy danych i atrybucji zdję
 
 ## Treść repo
 
-[**Oficjalne zasady ATU**](./Zdj%C4%99cia/Readme.md)
+[**Oficjalne zasady ATU**](./Zdj%C4%99cia)
 
-[Atrybucjia zdjęć](./Zdj%C4%99cia/Atrybucja.md)
+[Atrybucjia zdjęć](./Atrybucja)
 
-[Tabor](./Tabor/Readme.md)
+[Tabor](./Tabor)
 
-[Status taboru](./Tabor/Status_taboru.md)
+[Status taboru](./Status_taboru)
 
-[VIN-codes itp](./Tabor/VINs_producers_etc.md)
+[VIN-codes itp](./VINs_producers_etc)
 
-[Przedsiębiorstwa](./Przedsi%C4%99biorstwa/Readme.md)
+[Przedsiębiorstwa](./Przedsi%C4%99biorstwa)
 
 ## Geografia Polski na ATU
 
