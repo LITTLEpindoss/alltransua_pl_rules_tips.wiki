@@ -8,7 +8,7 @@ Zbiór zasad i wskazówek dotyczących prowadzenia bazy danych i atrybucji zdję
 
 [Tabor](./Tabor)
 
-[Status taboru](./Status_taboru)
+[Status pojazdu](./Status_pojazdu)
 
 [VIN-codes itp.](./VINs_producers_etc)
 
@@ -20,9 +20,9 @@ Na tej stronie mamy pełną geografię Polski. Dzieli się na trzy poziomy głó
 
 ## Terminologia
 
-Profil taboru - strona wyświetlająca historię i zdjęcie jednego konkretnego (fizycznie) pojazdu. Jeden profil może zawierać kilka wpisów.
+Profil pojazdu - strona wyświetlająca historię i zdjęcie jednego konkretnego (fizycznie) pojazdu. Jeden profil może zawierać kilka wpisów.
 
-Wpis (w profilu) - podmiot, który reprezentuje ważny moment w historii taboru (zmiana statusu, przeniesienie do innego miasta/firmy itp.).
+Wpis (w profilu) - podmiot, który reprezentuje ważny moment w historii pojazdu (zmiana statusu, przeniesienie do innego miasta/firmy itp.).
 
 ## Źródła informacji
 
