@@ -54,7 +54,7 @@ W przypadku braku zdjęć pojazdu w takim stanie lub braku innych zdjęć w ogó
 
 2.11. W przypadku oznaczenia kilku pojazdów, najpierw należy zaznaczyć tę widoczną na pierwszym planie (która jest najbardziej widoczna w ognisku kadru). Jeśli pojazdy w ramce mają jednakową wagę wizualną, należy ich wiązać zaczynając od lewej krawędzi zdjęcia. Jeśli to nie wystarczy do ustalenia pierwszeństwa, pojazd, który jest wyżej w ramce, powinien być powiązany jako pierwszy. Jeśli na zdjęciu układ wielu jednostek (skład, pociąg), wiązanie należy rozpocząć od pierwszego wagonu, jeśli są fotografowane z przodu lub od ostatniego, jeśli są fotografowane z tyłu.
 
-*Zobacz także: [Obiekty na zdjęciu](./Atrybucja.md#obiekty-na-zdj%C4%99ciu)*
+*Zobacz także: [Obiekty na zdjęciu](./Atrybucja-zdjęć#obiekty-na-zdj%C4%99ciu)*
 
 ## Jakość techniczna zdjęć
 
