@@ -23,7 +23,7 @@ Nazwy rodziny modeli należy używać tylko wtedy, gdy nie znasz dokładnej mody
 
 ## Zajezdnia
 
-*Zobacz także: [Miejsce rejestracji i oddziały](../Przedsi%C4%99biorstwa/Readme.md#Miejsce-rejestracji-i-oddziały)*
+*Zobacz także: [Miejsce rejestracji i oddziały](./Przedsi%C4%99biorstwa#Miejsce-rejestracji-i-oddziały)*
 
 W przeciwieństwie do Phototransu, nasze pojazdy są przypisane do działającej bazy, a nie do prawnego właściciela.
 
@@ -35,9 +35,9 @@ Nie wskazujemy w ewidencji pośrednich właścicieli tymczasowych (sprzedawcy, i
 
 ### Przekazania między oddziałami
 
-*Zobacz także: [Jak ustalać transfery między oddziałami](../Zrdo%C5%82a_informacji.md#jak-ustalac-transfery-miedzy-oddziałami)*
+*Zobacz także: [Jak ustalać transfery między oddziałami](./Zrdo%C5%82a_informacji#jak-ustalac-transfery-miedzy-oddziałami)*
 
-*Zobacz także: [Zmiana statusu](./Status_taboru.md#zmiana-statusu)*
+*Zobacz także: [Zmiana statusu](./Status_taboru#zmiana-statusu)*
 
 W idealnej sytuacji wszystkie transfery pomiędzy oddziałami/zajezdniami/przedsiębiorstwami powinny być wprowadzane do bazy danych.
 
@@ -48,7 +48,7 @@ Aby nie stracić informacji o krótkim pobycie transportu w jakimś przedsiębio
 
 ## Numer fabryczny, VIN i fabryki
 
-Wszystkie informacje o kodach VIN, fabrykach i numerach fabrycznych znajdują się w osobnym [pliku](./VINs_producers_etc.md).
+Wszystkie informacje o kodach VIN, fabrykach i numerach fabrycznych znajdują się w osobnym [pliku](./VINs_producers_etc).
 
 ## Daty "Od" i "Do"
 
@@ -73,7 +73,7 @@ Tutaj wpisujemy datę:
 
 ## Status pojazdu
 
-Wszystkie informacje o statusie znajdują się w oddzielnym [pliku](./Status_taboru.md).
+Wszystkie informacje o statusie znajdują się w oddzielnym [pliku](./Status_taboru).
 
 ## Notatka
 
@@ -89,7 +89,7 @@ Jeśli wszystkie niezbędne informacje nie mieszczą się w tym polu, to można 
 
 ## Funkcje, historia, notatki
 
-*Zobacz także: [Zmiana statusu](./Status_taboru.md#zmiana-statusu)*
+*Zobacz także: [Zmiana statusu](./Status_taboru#zmiana-statusu)*
 
 To pole jest przeznaczone przede wszystkim do wyświetlania momentów historii, które nie są wyświetlane jako osobne wpisy profilu zgodnie z zasadami serwisu lub opisanych w tym Repo.
 
@@ -99,7 +99,7 @@ Innym przykładem może być historia transferów transportowych:
 - między przedsiębiorstwami, w których przebywał krócej niż miesiąc (np. „wycieczki” egzemplarzów testowych po kraju).
 - historia z innych regionów/krajów, w których redaktor nie ma uprawnień do dodawania wpisów.
 
-Kolejnym przykładem są statystyki transportowe. Więcej na ten temat można przeczytać w [tym](./Status_taboru.md) pliku.
+Kolejnym przykładem są statystyki transportowe. Więcej na ten temat można przeczytać w [tym](./Status_taboru) pliku.
 
 W tym polu można również wpisać inne opcjonalne informacje, takie jak kolor autobusu, jego status prawny (prawdziwy właściciel (bank itp.)), informacje statystyczne (np. "12. zmodernizowany tramwaj tego typu w zajezdni Lipiny") itp. Ważne jest, aby trzymać się ram zdrowego rozsądku i czystości tego pola, aw niektórych przypadkach powstrzymać się od dodawania pewnych niezbyt ważnych informacji.
 
