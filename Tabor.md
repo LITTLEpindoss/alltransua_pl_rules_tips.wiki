@@ -2,9 +2,9 @@
 
 Tworząc nową jednostkę taboru można wybrać jeden z dwóch rodzajów prezentacji formularzy: uproszczony (standardowy) i pełny.
 
-![Tryb uproszczony](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/tree/dev/Tabor/Misc/short_create_tabor.png)
+![Tryb uproszczony](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/blob/dev/Tabor/Misc/short_create_tabor.png)
 
-![Tryb pełny](./Misc/long_create_tabor.png)
+![Tryb pełny](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/blob/dev/Tabor/Misc/long_create_tabor.png)
 
 Podczas dodawania zdjęcia korzystanie z pełnego formularza do tworzenia jest mile widziane, ale nie wymagane.
 Oficjalne, dodawanie szczegółów do bazy danych jest zadaniem redaktorów. Jedynym problemem jest ich ograniczona liczba i czas.
