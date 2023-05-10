@@ -10,7 +10,7 @@ Po drugie - tworzymy prawdziwe oddzielne podmioty prawne, takie jak Sp. z o.o., 
 
 Kolejnym krokiem będzie ustalenie, gdzie firma przechowuje swój pojazd. Jeśli mają tylko jedno rzeczywiste miejsce i jest ono tym samym co rejestracja prawna - to dobrze i już możesz zacząć dodawać pojazd do firmy-matki.
 
-Jeżeli takich miejsc jest więcej niż jedno i/lub miejsce garażowania jest inne niż miejsce rejestracji firmy to trzeba stworzyć oddział/zajezdnię w miejsce rzeczywistego "magazynowania" transportu.
+Jeżeli takich miejsc jest więcej niż jedno i/lub miejsce garażowania jest inne niż miejsce rejestracji firmy to trzeba stworzyć oddział/zajezdnię w miejsce rzeczywistego "magazynowania" pojazdów.
 
 Weźmy jako przykład firmę Irex/Meteor, która posiada oddziały w całej Polsce. Jeśli autobus został sfotografowany na terenie Lublina, to znaczy, że tam musze być lubelski oddział firmy Irex/Meteor i autobus tworzymy w nim, ponieważ on jest przechowywany i serwisowany przez zajezdnię w tym mieście (i nie jeździ co dzień do Świętochlowic iz powrotem😅).
 
@@ -39,7 +39,7 @@ Przedsiębiorstwa historycznychne dodajemy do bazy w przypadku, gdy jeden z ich 
     * Przedsiębiorstwo Komunikacji Miejskiej Katowice Sp. z o.o.
     * Simkol SA
     * Oddział Sosnowiec - (od PKS Tarnobrzeg czy PKS Grodzisk M.)
-* Krótka nazwa - nazwa, która będzie używana głównie w historii profilu transportu. Z jednej strony powinna być krótką, az drugiej w pełni opisywać firmę/oddział. Przykłady:
+* Krótka nazwa - nazwa, która będzie używana głównie w historii profilu pojazdu. Z jednej strony powinna być krótką, az drugiej w pełni opisywać firmę/oddział. Przykłady:
     * Dla Przedsiębiorstwa Komunikacji Miejskiej Sp. z o.o. (w Sosnowcu) - PKM - bez nazwy miasta, gdyż będzie ona wpisana w innej kolumnie tabeli
     * Dla Zajezdni „Zagórze” (część PKMu Sosnowiec) - „Zagórze” - bez nazwy firmy ze względu na unikalność nazwy
     * Dla Oddziału Sosnowiec (część PKSu Grodisk M.) - PKS Grodzisk M. Sosnowiec - z nazwą firmy i miasta ponieważ: 1) w Sosnowcu istnieje kilka jednostek z nazwą "Oddział Sosnowiec"; 2) PKS Grodzisk M. może mieć kilka nienazwanych oddziałów typu "Oddział xxx"

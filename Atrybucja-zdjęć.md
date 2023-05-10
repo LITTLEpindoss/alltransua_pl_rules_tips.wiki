@@ -1,4 +1,4 @@
-**Radzę wpisywać numer boczny pojazdu/tablice rejestracyjne w wyszukiwarce globalnej i w przypadku znalezienia wgrać zdjęcie przez profil pojazdu. W ten sposób unikniesz tworzenia duplikatów profili transportowych!!!**
+**Radzę wpisywać numer boczny pojazdu/tablice rejestracyjne w wyszukiwarce globalnej i w przypadku znalezienia wgrać zdjęcie przez profil pojazdu. W ten sposób unikniesz tworzenia duplikatów profili pojazdowych!!!**
 
 ## Miasto/region
 

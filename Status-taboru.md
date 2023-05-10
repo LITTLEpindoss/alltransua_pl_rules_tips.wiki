@@ -1,12 +1,12 @@
 ## Stan
 
-- Nowy - nowy i nigdy nie był używany przez żadne przedsiębiorstwo (zwykle dotyczy nowego sprzętu, który nie był jeszcze na linii)
+- Nowy - nowy pojazd, nigdy nie był używany przez żadne przedsiębiorstwo (zwykle dotyczy nowego sprzętu, który nie był jeszcze na linii)
 
 - Nieużywany w tym przedsiębiorstwie – używany pojazd, który został przeniesiony z innego działu/przedsiębiorstwa i który jeszcze nie był eksploatowany w tym przedsiębiorstwie
 
-- Nie eksploatowany – transport, który aktualnie nie jest używany, najczęściej z powodu awarii
+- Nie eksploatowany – pojazd, który aktualnie nie jest używany, najczęściej z powodu awarii
 
-- Wycofany z eksploatacji - jednostka transportowa, która nie będzie już (jej wykorzystanie nie jest planowane) w eksploatacji w tym przedsiębiorstwie
+- Wycofany z eksploatacji - pojazd, który nie będzie już (jego wykorzystanie nie jest planowane) w eksploatacji w tym przedsiębiorstwie
 
 - Skasowany - jeśli historia pojazdu zakończyła się obecnie w tym przedsiębiorstwie lub jeśli został zezłomowany
 
@@ -101,7 +101,7 @@ Modernizacja pojazdu jest wyświetlana na stronie internetowej tylko wtedy, gdy 
 
 ![Modernizacja](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/blob/dev/Tabor/Misc/modernization.png)
 
-W przypadku wymiany częśći numerowanej należy utworzyć nowy <ins>**PROFIL**</ins>, czyli odrębną jednostkę transportową. Wtedy dla ostatniego wpisu starego profilu tego samochodu należy wskazać odpowiedni stan określonej częśći numerowanej (na przykład stan starego nadwozia) - "Skasowany", "Niewiadomo" itp.
+W przypadku wymiany częśći numerowanej należy utworzyć nowy <ins>**PROFIL**</ins>, czyli odrębny pojazd. Wtedy dla ostatniego wpisu starego profilu pojazdu należy wskazać odpowiedni stan określonej częśći numerowanej (na przykład stan starego nadwozia) - "Skasowany", "Niewiadomo" itp.
 
 Na przykład ten Konstal nie jest przywiązany do żadnego starego profilu, ponieważ jest wykonany na bazie zupełnie nowego pudła:
 
