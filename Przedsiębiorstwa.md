@@ -2,7 +2,7 @@
 
 Przede wszystkim musimy stworzyć podmiot prawny. We wszystkich przypadkach powinny być tworzone w miejscu urzędowym, np. z baz danych KRS.
 
-*Zobacz także: [Bazy KRS](../Zrdo%C5%82a_informacji.md#Bazy-KRS)*
+*Zobacz także: [Bazy KRS](./Źródła-informacji#Bazy-KRS)*
 
 Po drugie - tworzymy prawdziwe oddzielne podmioty prawne, takie jak Sp. z o.o., SA itp. Nie tworzymy konsorcjów wykorzystywanych do przetargów liniowych lub do innych celów. W oddzielnych przypadkach możemy połączyć kilka podmiotów prawnych w jeden, jeśli są one połączone przez tego samego właściciela, garaża itp. i trudno jest określić, do której dokładnie firmy należy każdy transport i/lub utworzenie oddzielnych firm spowoduje powstanie dziesiątek podobnych oddziałów w tych samych miejscach. Musisz także odróżnić prawdziwe konsorcja od „fałszywych”:
 * Konsorcjum (Krzysztof Pawelec Usługi Transportowe, Przedsiębiorstwo Komunikacji Metropolitalnej Sp. z o.o. w Świerklańcu) ktory obsługuje linia M3 w Katowicach - konsorcjum realne
