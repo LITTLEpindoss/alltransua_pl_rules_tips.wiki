@@ -23,7 +23,7 @@ Nazwy rodziny modeli należy używać tylko wtedy, gdy nie znasz dokładnej mody
 
 ## Zajezdnia
 
-*Zobacz także: [Miejsce rejestracji i oddziały](./Przedsi%C4%99biorstwa#Miejsce-rejestracji-i-oddziały)*
+*Zobacz także: [Miejsce rejestracji i oddziały](./Przedsiębiorstwa#Miejsce-rejestracji-i-oddziały)*
 
 W przeciwieństwie do Phototransu, nasze pojazdy są przypisane do działającej bazy, a nie do prawnego właściciela.
 
@@ -35,7 +35,7 @@ Nie wskazujemy w ewidencji pośrednich właścicieli tymczasowych (sprzedawcy, i
 
 ### Przekazania między oddziałami
 
-*Zobacz także: [Jak ustalać transfery między oddziałami](./Zrodła-informacji#jak-ustalac-transfery-miedzy-oddziałami)*
+*Zobacz także: [Jak ustalać transfery między oddziałami](./Zrodła-informacji#jak-ustalać-transfery-między-oddziałami)*
 
 *Zobacz także: [Zmiana statusu](./Status-taboru#zmiana-statusu)*
 
