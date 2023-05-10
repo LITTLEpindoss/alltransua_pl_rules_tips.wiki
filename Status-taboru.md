@@ -14,7 +14,7 @@
 
 - Zniknął - kiedy wiemy na pewno, że zniknął (nieważne jak dziwnie to brzmi😅)
 
-- Modernizacja/zmiana modelu (**WAŻNE!!!** - czytaj: [Modernizacja i profile pojazdów](#modernizacja-i-profile-pojazdów))
+- Modernizacja/zmiana modelu (**WAŻNE!!!** - czytaj: [Modernizacja i profile pojazdów](#modernizacje-i-profile-taborowe))
 
 - Zmiana miasta lub przedsiębiorstwa - w przypadku przeniesienia pojazdu do innej firmy (ze zmianą miasta lub bez)
 
