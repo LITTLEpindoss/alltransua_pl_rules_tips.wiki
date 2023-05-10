@@ -35,7 +35,7 @@ Nie wskazujemy w ewidencji pośrednich właścicieli tymczasowych (sprzedawcy, i
 
 ### Przekazania między oddziałami
 
-*Zobacz także: [Jak ustalać transfery między oddziałami](./Zrdo%C5%82a-informacji#jak-ustalac-transfery-miedzy-oddziałami)*
+*Zobacz także: [Jak ustalać transfery między oddziałami](./Zrodła-informacji#jak-ustalac-transfery-miedzy-oddziałami)*
 
 *Zobacz także: [Zmiana statusu](./Status-taboru#zmiana-statusu)*
 
