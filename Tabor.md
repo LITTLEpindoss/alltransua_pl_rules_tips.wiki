@@ -1,5 +1,3 @@
-# Zasady i porady dotyczące taboru
-
 Tworząc nową jednostkę taboru można wybrać jeden z dwóch rodzajów prezentacji formularzy: uproszczony (standardowy) i pełny.
 
 ![Tryb uproszczony](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/blob/dev/Tabor/Misc/short_create_tabor.png)
