@@ -1,5 +1,7 @@
 **Zastrzeżenie.** Wszystkie źródła informacji, których używasz do wypełnienia bazy danych, muszą być dostępne do wolnego kopiowania lub należy uzyskać zgodę właściciela danych na ich wykorzystanie.
 
+Przeczytajcie wszystkie zasady poszczególnych zasobów/stron internetowych i ich prawa autorskie. W niektórych przypadkach kopiowanie danych jest ograniczone, w innych tylko za zgodą właściciela, w niektórych musisz umieścić link referencyjny itp. Jeśli masz wątpliwości co do uprawnień, to przynajmniej nie pisz źródła danych i skontaktuj się z administracją serwisu (na przykład na czacie)
+
 ## Jak ustalać transfery między oddziałami
 
 Jednym z łatwych sposobów identyfikacji transferów pojazdów między zajezdniami/oddziałami jest spojrzenie na historię zdjęć na różnych platformach internetowych.
