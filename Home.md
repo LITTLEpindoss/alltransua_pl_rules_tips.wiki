@@ -26,4 +26,4 @@ Wpis (w profilu) - podmiot, który reprezentuje ważny moment w historii pojazdu
 
 ## Źródła informacji
 
-Znajdziesz [tutaj](./Zrodła-informacji)
+Znajdziesz [tutaj](./Źródła-informacji)
