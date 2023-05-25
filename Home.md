@@ -27,3 +27,24 @@ Wpis (w profilu) - podmiot, który reprezentuje ważny moment w historii pojazdu
 ## Źródła informacji
 
 Znajdziesz [tutaj](./Źródła-informacji)
+
+## Częste błędy
+
+Przypominam ze "ulica", "plac", "rondo" itd piszą się z malej literki.
+
+Proszę wpisywać historie pojazdu z innych krajów/województw (kiedy nie macie na nich uprawień) w pole "Historia" i/lub wysyłać mi link na taki pojazd żeby w przyszłości nie było duplikatów.
+
+Wyszukiwarka pojazdów na stronie działa nie tylko z numerami pojazdów ale tez z vin-kodami - więc zapraszam do używania tej funkcji aby uniknąć duplikatów.
+
+Przypominam ze osobny wpis w profilu tworzymy tylko dla następnych statusów:
+- "Modernizacja/zmiana modelu"
+- "Zmiana miasta lub przedsiębiorstwa"
+- "Przekazany w ramach przedsiębiorstwa"
+- "Zmiana danych w ramach oddziału"
+- w przypadku zmiany przeznaczenia pojazdu ("Celu" pojazdu)
+więc inne statusy mogą być używane tylko dla aktualnego wpisu.
+
+Nie zapomnij wpisać numeru fabrycznego (jeśli to możliwe) oraz wybrać miejsce montażu.
+
+Proszę podać pełną nazwę przedsiębiorstwa pobraną z bazy KRS. Jeśli to jest jak "Przedsiębiorstwo komunikacji miejskiej Katowice Sp. z o.o." wtedy piszemy to tak jak jest, a NIE skróconą wersję jak "PKM Katowice Sp. z o.o." itp. Dla wersji skróconej mamy osobne pole. Należy również pamiętać, że w polu nazwy skróconej zwykle nie wpisujemy nazwy miasta ani formy prawnej, ponieważ ta nazwa będzie używana w profilu pojazdu.
+![company name](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/blob/dev/Tabor/Misc/company_name.png)
