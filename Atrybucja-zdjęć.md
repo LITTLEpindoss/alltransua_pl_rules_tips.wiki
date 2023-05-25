@@ -82,6 +82,14 @@ Nazwy stacji, peronów itp. w innych krajach należy podawać zgodnie z pisowni�
 
 ## Obiekty na zdjęciu
 
+(2.10.) Jeżeli w kadrze znajduje się kilka pojazdów, wskazane jest powiązanie zdjęcia z tymi pojazdami, część zdjęcia z którymi ma wartość informacyjną:
+* są one pokazane w całości (jeśli są to drugie, trzecie, itd. samochody w systemie – co najmniej jedna część boczna, przednia lub tylna jest pokazana w całości)
+* wystarczająco duże, aby pokazać szczegóły, znajdują się w centrum kadru, a nie na jego tle
+
+W przypadku braku zdjęć pojazdu w takim stanie lub braku innych zdjęć w ogóle, dopuszcza się powiązanie takiego pojazdu w przypadku niepełnego spełnienia powyższych wymagań.
+
+(2.11.) W przypadku oznaczenia kilku pojazdów, najpierw należy zaznaczyć tę widoczną na pierwszym planie (która jest najbardziej widoczna w ognisku kadru). Jeśli pojazdy w ramce mają jednakową wagę wizualną, należy ich wiązać zaczynając od lewej krawędzi zdjęcia. Jeśli to nie wystarczy do ustalenia pierwszeństwa, pojazd, który jest wyżej w ramce, powinien być powiązany jako pierwszy. Jeśli na zdjęciu układ wielu jednostek (skład, pociąg), wiązanie należy rozpocząć od pierwszego wagonu, jeśli są fotografowane z przodu lub od ostatniego, jeśli są fotografowane z tyłu.
+
 (7.5.) Nie zapomnij odznaczyć „Tablice rejestracyjne są zgodne z miastem na zdjęciu” w przypadku, gdy pojazd na zdjęciu jest przypisany do zajezdni w innym mieście/gminie niż na zdjęciu. Jednocześnie nie zapominaj, że pojazd na stronie jest przypisany do zajezdni, a nie do prawnego miejsca rejestracji właściciela, dlatego w przypadku dodania zdjęcia **NIE** przez profil pojazdu, ale przez **strona główna** - uważaj przy wyszukiwaniu konkretnego pojazdu, aby nie stworzyć duplikatu już istniejącego.
 
 *Zobacz także: [Temat zdjęć](./Zdjęcia#temat)*
