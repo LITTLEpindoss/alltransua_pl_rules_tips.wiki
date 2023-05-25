@@ -46,14 +46,6 @@ Tłumaczenie oficjalnych zasad ATU. Numery referencyjne z nich są dodawane prze
 
 2.9. Dla zdjęć infrastruktury, jeżeli w kadrze znajduje się pojazd, dopuszcza się powiązanie z zapisem tego pojazdu, jeżeli część zdjęcia z nim jest wystarczająco informacyjna.
 
-2.10. Jeżeli w kadrze znajduje się kilka pojazdów, wskazane jest powiązanie zdjęcia z tymi pojazdami, część zdjęcia z którymi ma wartość informacyjną:
-* są one pokazane w całości (jeśli są to drugie, trzecie, itd. samochody w systemie – co najmniej jedna część boczna, przednia lub tylna jest pokazana w całości)
-* wystarczająco duże, aby pokazać szczegóły, znajdują się w centrum kadru, a nie na jego tle
-
-W przypadku braku zdjęć pojazdu w takim stanie lub braku innych zdjęć w ogóle, dopuszcza się powiązanie takiego pojazdu w przypadku niepełnego spełnienia powyższych wymagań.
-
-2.11. W przypadku oznaczenia kilku pojazdów, najpierw należy zaznaczyć tę widoczną na pierwszym planie (która jest najbardziej widoczna w ognisku kadru). Jeśli pojazdy w ramce mają jednakową wagę wizualną, należy ich wiązać zaczynając od lewej krawędzi zdjęcia. Jeśli to nie wystarczy do ustalenia pierwszeństwa, pojazd, który jest wyżej w ramce, powinien być powiązany jako pierwszy. Jeśli na zdjęciu układ wielu jednostek (skład, pociąg), wiązanie należy rozpocząć od pierwszego wagonu, jeśli są fotografowane z przodu lub od ostatniego, jeśli są fotografowane z tyłu.
-
 *Zobacz także: [Obiekty na zdjęciu](./Atrybucja-zdjęć#obiekty-na-zdj%C4%99ciu)*
 
 ## Jakość techniczna zdjęć
