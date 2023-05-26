@@ -10,7 +10,7 @@ Zbiór zasad i wskazówek dotyczących prowadzenia bazy danych i atrybucji zdję
 
 [Status pojazdu](./Status_pojazdu)
 
-[VIN-codes itp.](./VINs_producers_etc)
+[VIN-codes itp.](./Numer-fabryczny-i-VIN)
 
 [Przedsiębiorstwa](./Przedsi%C4%99biorstwa)
 
