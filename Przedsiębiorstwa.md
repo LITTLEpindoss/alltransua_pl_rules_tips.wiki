@@ -55,6 +55,7 @@ Sortowanie:
 * 10 - kolej miejska
 * 50 - miejskie i prywatne firmy transportu regionalnego i międzynarodowego
 * 100 - firmy z autobusami serwisowymi (dla pracowników itp.)
+* 200 - kluby, towarzystwa miłośników, muzeum
 
 Przestrzeganie tej zasady nie jest ścisłe iw niektórych przypadkach lokalni redaktorzy mogą stworzyć własną hierarchię, ale na przyszłość dobrze byłoby mieć wspólną hierarchię w całym kraju.
 
