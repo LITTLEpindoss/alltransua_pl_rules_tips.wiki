@@ -58,7 +58,7 @@ td
 
 
 
-Imie | Profil | Stanowisko | Lokacjie
+Imię | Profil | Stanowisko | Lokacje
 -- | -- | -- | --
 Denys | https://alltransua.com/profile/30 | Administrator | +
 Dmytro | https://alltransua.com/profile/507 | Fotomoderator | +
