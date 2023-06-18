@@ -65,14 +65,15 @@ Dmytro | https://alltransua.com/profile/507 | Fotomoderator | +
 Wadym | https://alltransua.com/profile/526 | Redaktor | +
 Oleh | https://alltransua.com/profile/404 | Redaktor | +
 Jacek | https://alltransua.com/profile/457 | Redaktor | Mazowiecke, Lubelskie
-Michał | https://alltransua.com/profile/985 | Redaktor | Mazowiecke, Słupsk
+Michał | https://alltransua.com/profile/985 | Redaktor | Mazowiecke, Pomorskie
 Michał | https://alltransua.com/profile/986 | Redaktor | Zachodnio-pomorskie, Zielona Góra
 Matthew | https://alltransua.com/profile/994 | Redaktor | Mazowiecke
 Sebastian | https://alltransua.com/profile/996 | Redaktor | Kujawsko-pomorskie
-Sylwester | https://alltransua.com/profile/998 | Redaktor | Lubelskie, Śląskie, Andrychow, Radom, Bydgoszcz, Tczew, Olsztyn, Gdynia,   Grudziądz, Kraków
+Sylwester | https://alltransua.com/profile/998 | Redaktor | Lubelskie, Śląskie, Andrychow, Bydgoszcz, Tczew, Olsztyn, Gdynia, Grudziądz, Kraków
 Stas | https://alltransua.com/profile/569 | Redaktor | Kraków, Tychy
 Jarek | https://alltransua.com/profile/512 | Redaktor | Wrocław
-
+Maciej | https://alltransua.com/profile/1101 | Redaktor | Radom
+Mateusz | https://alltransua.com/profile/1110 | Redaktor | Dolnośląskie
 
 
 </body>
