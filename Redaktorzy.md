@@ -80,4 +80,4 @@ Mateusz | https://alltransua.com/profile/1110 | Redaktor | Dolnośląskie
 
 </html>
 
-![MapChart_Map](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/assets/39121665/36e0f869-86bc-4985-8ce9-050c09d97ed0)
+![MapChart_Map](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/assets/39121665/cea0985c-f85b-4fa4-bdd4-5d5ab1fc0b21)
