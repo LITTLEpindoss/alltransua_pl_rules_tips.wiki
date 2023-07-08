@@ -10,7 +10,7 @@
 
 To pole podaje lokalizację, w której znajdował się pojazd w momencie robienia zdjęcia. Jeśli zdjęcie jest połączone z kilkoma pojazdami znajdującymi się w różnych lokalizacjach fotografowania, wskazana jest lokalizacja pierwszego z połączonych pojazdów.
 
-(7.2.1.) Miejsce fotografowania należy wskazać tylko w przypadku zdjęć zewnętrznych i infrastruktury. W przypadku innych kategorii zdjęć (podpunkty 3.2 – 3.6)  określanie miejsca wykonania zdjęcia nie jest potrzebne.
+(7.2.1.) Miejsce fotografowania należy wskazać tylko w przypadku zdjęć zewnętrznych i infrastruktury. W przypadku innych kategorii zdjęć (podpunkty 2.2 – 2.6)  określanie miejsca wykonania zdjęcia nie jest potrzebne.
 
 (7.2.2.) Miejsce strzelania powinno być oznaczone małą literą (ulica, plac, pętla), chyba że zaczyna się wielką literą zgodnie z pisownią.
 
