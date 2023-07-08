@@ -57,6 +57,8 @@ Sortowanie:
 * 100 - firmy z autobusami serwisowymi (dla pracowników itp.)
 * 200 - kluby, towarzystwa miłośników, muzeum
 * 300 - fabryki, dealer'y itp.
+* 400 - zamknięte miejskie
+* 500 - zamknięte inne
 
 Przestrzeganie tej zasady nie jest ścisłe iw niektórych przypadkach lokalni redaktorzy mogą stworzyć własną hierarchię, ale na przyszłość dobrze byłoby mieć wspólną hierarchię w całym kraju.
 
