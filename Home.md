@@ -40,7 +40,7 @@ Przypominam ze osobny wpis w profilu tworzymy tylko dla następnych statusów:
 - "Modernizacja/zmiana modelu"
 - "Zmiana miasta lub przedsiębiorstwa"
 - "Przekazany w ramach przedsiębiorstwa"
-- "Zmiana danych w ramach oddziału" (+ w tym w przypadkach zmiany przeznaczenia pojazdu ("Celu" pojazdu)
+- "Zmiana danych w ramach oddziału" (+ w tym w przypadkach zmiany przeznaczenia pojazdu ("Celu" pojazdu))
 
 !!!!!więc inne statusy mogą być używane tylko dla aktualnego wpisu!!!!!
 
