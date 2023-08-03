@@ -42,9 +42,10 @@ Przypominam ze osobny wpis w profilu tworzymy tylko dla następnych statusów:
 - "Przekazany w ramach przedsiębiorstwa"
 - "Zmiana danych w ramach oddziału"
 - w przypadku zmiany przeznaczenia pojazdu ("Celu" pojazdu)
-więc inne statusy mogą być używane tylko dla aktualnego wpisu.
 
-Nie zapomnij wpisać numeru fabrycznego (jeśli to możliwe) oraz wybrać miejsce montażu.
+!!!!!więc inne statusy mogą być używane tylko dla aktualnego wpisu.!!!!!
+
+!!Nie zapomnij wpisać numeru fabrycznego (jeśli to możliwe) oraz wybrać miejsce montażu.!!
 
 Proszę podać pełną nazwę przedsiębiorstwa pobraną z bazy KRS. Jeśli to jest jak "Przedsiębiorstwo komunikacji miejskiej Katowice Sp. z o.o." wtedy piszemy to tak jak jest, a NIE skróconą wersję jak "PKM Katowice Sp. z o.o." itp. Dla wersji skróconej mamy osobne pole. Należy również pamiętać, że w polu nazwy skróconej zwykle nie wpisujemy nazwy miasta ani formy prawnej, ponieważ ta nazwa będzie używana w profilu pojazdu.
 ![company name](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/blob/dev/Tabor/Misc/company_name.png)
