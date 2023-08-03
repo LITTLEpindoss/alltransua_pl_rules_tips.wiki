@@ -43,7 +43,7 @@ Przypominam ze osobny wpis w profilu tworzymy tylko dla następnych statusów:
 - "Zmiana danych w ramach oddziału"
 - w przypadku zmiany przeznaczenia pojazdu ("Celu" pojazdu)
 
-!!!!!więc inne statusy mogą być używane tylko dla aktualnego wpisu.!!!!!
+!!!!!więc inne statusy mogą być używane tylko dla aktualnego wpisu!!!!!
 
 !!Nie zapomnij wpisać numeru fabrycznego (jeśli to możliwe) oraz wybrać miejsce montażu.!!
 
