@@ -22,10 +22,11 @@ Tramwaje w większości przypadków mają tylko numery fabryczne (pomimo tego, �
 
 Kod WMI - WV1
 
-Miejsca montażu są oznaczone 11. znakiem kodu VIN 
+Miejsca montażu są oznaczone 11. znakiem kodu VIN
 
 WV1________?______
 
+- H - Volkswagenwerk Hannover
 - 6 - Mercedes-Benz Werk Düsseldorf
 - 7 - Mercedes-Benz Ludwigsfelde GmbH
 - 9 - Zakład Crafter Września
@@ -46,7 +47,7 @@ WAG_______?______
 - 4 - NEOPLAN Bus GmbH, Pilsting (od 2003)
 - 5 - NEOPLAN Bus GmbH, Plauen (od 2003)
 - 6 - Tovarna Vozil Maribor (od 2003)
-- B, C, G, H, J, S - MAN Truck & Bus Standort Salzgitter
+- B, C, G, H, J, S, W - MAN Truck & Bus Standort Salzgitter
 - R - MAN Bus Sp. z o.o.
 - T - MAN Türkiye A.Ş.
 
@@ -58,9 +59,11 @@ Miejsca montażu są oznaczone 11. znakiem kodu VIN
 
 WMA_______?______
 
-- B, C, G, H, J, S - MAN Truck & Bus Standort Salzgitter
+- B, C, G, H, J, S, W - MAN Truck & Bus Standort Salzgitter
 - F, R - MAN Bus Sp. z o.o.
 - T - MAN Türkiye A.Ş.
+- L - ÖAF-Gräf & Stift AG
+- Y - Steyr Automotive GmbH
 - 3 - NEOPLAN Bus GmbH, Stuttgart
 - 4 - NEOPLAN Bus GmbH, Pilsting
 - 5 - NEOPLAN Bus GmbH, Plauen
@@ -78,15 +81,16 @@ WEB_______??_____
 
 - 30xxxxx - EvoBus GmbH
 - 31xxxxx - EvoBus GmbH
-- 32xxxxx - Mercedes-Benz Türk A.Ş.
-- 06xxxxx - EvoBus France S.A.S.U
 - 37xxxxx - EvoBus GmbH
+- 32xxxxx - Mercedes-Benz Türk A.Ş.
+- 34xxxxx - Mercedes-Benz Türk A.Ş.
+- 06xxxxx - EvoBus France S.A.S.U
 
 #### Mercedes-Benz Group AG
 
 Kod WMI - WDB
 
-Miejsca montażu są oznaczone 11. znakiem kodu VIN 
+Miejsca montażu są oznaczone 11. znakiem kodu VIN
 
 WDB________?______
 
@@ -97,7 +101,7 @@ WDB________?______
 
 Kod WMI - VNE
 
-Miejsca montażu są oznaczone 11. znakiem kodu VIN 
+Miejsca montażu są oznaczone 11. znakiem kodu VIN
 
 VNE________?______
 
@@ -107,6 +111,14 @@ VNE________?______
 ### Solaris
 
 Informacje o rozkodowaniu VIN można znaleźć na [stronie](https://autobus-vin.fandom.com/pl/wiki/Solaris)
+
+### BYD
+
+Miejsca montażu są oznaczone 11. znakiem kodu VIN
+
+- 0, 1, 3, 4, 7 - BYD Automobile Industry Co., Ltd.
+- 2 - BYD Coach & Bus LLC
+- 5 - BYD Electric Bus & Truck Hungary Kft.
 
 ## Podwozie i nadwozie
 
