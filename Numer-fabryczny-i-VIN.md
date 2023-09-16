@@ -79,7 +79,7 @@ WEB_______??_____
 - 30xxxxx - EvoBus GmbH
 - 31xxxxx - EvoBus GmbH
 - 32xxxxx - Mercedes-Benz Türk A.Ş.
-- 6xxxxxx - EvoBus France S.A.S.U
+- 06xxxxx - EvoBus France S.A.S.U
 - 37xxxxx - EvoBus GmbH
 
 #### Mercedes-Benz Group AG
