@@ -14,8 +14,9 @@ Stas | https://alltransua.com/profile/569 | Redaktor | Kraków, Tychy
 Jarek | https://alltransua.com/profile/512 | Redaktor | Wrocław
 Maciej | https://alltransua.com/profile/1101 | Redaktor | Mazowieckie, Łódzkie
 Mateusz | https://alltransua.com/profile/1110 | Redaktor | Dolnośląskie, Podkarpackie, Wielkopolskie, Mazowieckie
-Bartosz | https://alltransua.com/profile/1181 | Redaktor | Włocławek, Warszawa, Otwock
+Krzysztof | https://alltransua.com/profile/1181 | Redaktor | Włocławek, Warszawa, Otwock
 Krzysztof | https://alltransua.com/profile/1194 | Redaktor | Dolnośląskie
 Karol | https://alltransua.com/profile/1269 | Redaktor | Kędzierzyn-Koźle
 
-![MapChart_Map](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/assets/39121665/cea0985c-f85b-4fa4-bdd4-5d5ab1fc0b21)
+![MapChart_Map](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/assets/39121665/bbdc4a44-7a2b-4862-b271-5bf6bd8c3cda)
+
