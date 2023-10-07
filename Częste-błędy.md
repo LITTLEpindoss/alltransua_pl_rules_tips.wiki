@@ -25,7 +25,7 @@ Zwróć uwagę ze Solaris ma dwa standardy VINów od których zależy numer fabr
 
 Tylko jeżeli w nadanych stronach nie ma informacji informacji o numerze/fabryce - wyłącznie wtedy można zostawić te pola pustymi i zgłosić to do mnie.
 
-W przypadku np. skandynawskich autobusów czy sprinterów nazwą autobusu jest nazwa nadwozia:
+W przypadku niektórych autobusów, np. skandynawskich czy sprinterów, nazwą autobusu jest nazwa nadwozia:
 * Vest Center H
 * Cuby City Line
 * Volvo 7900
