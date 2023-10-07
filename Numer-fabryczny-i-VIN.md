@@ -75,8 +75,7 @@ Dodatkowa informacja na [stronie](http://buspilotin.com/index.php/man/man-vin)
 #### Setra
 
 Kod WMI - WKK:
-- Karl Kässbohrer Fahrzeugwerke GmbH - do 1995
-- Daimler Buses GmbH - od 1995
+- Daimler Buses GmbH
 
 Kod WMI - VS9:
 - EvoBus Ibérica, S.A.U.
