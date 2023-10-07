@@ -83,8 +83,9 @@ Kod WMI - VS9:
 Kod WMI - VF9:
 - Daimler Buses France SASU
 
-
 #### EvoBus GmbH
+
+Korzystny link - [lista modeli autobusów Mercedes](https://lexikom.org/listen/daimler-baumusterliste/)
 
 Kod WMI - WEB
 W przypadku Citaro i Conecto miejsce montażu można określić na podstawie 11. i 12. znaku kodu VIN
