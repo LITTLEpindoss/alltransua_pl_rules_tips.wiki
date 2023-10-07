@@ -78,7 +78,7 @@ Kod WMI - WKK:
 - Daimler Buses GmbH
 
 Kod WMI - VS9:
-- EvoBus Ibérica, S.A.U.
+- Daimler Buses España, S.A.U.
 
 Kod WMI - VF9:
 - Daimler Buses France SASU
