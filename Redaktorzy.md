@@ -17,6 +17,7 @@ Mateusz | https://alltransua.com/profile/1110 | Redaktor | Dolnośląskie, Podka
 Krzysztof | https://alltransua.com/profile/1181 | Redaktor | Włocławek, Warszawa, Otwock
 Krzysztof | https://alltransua.com/profile/1194 | Redaktor | Dolnośląskie
 Karol | https://alltransua.com/profile/1269 | Redaktor | Kędzierzyn-Koźle
+Bartosz | https://alltransua.com/profile/1160 | Redaktor | Słupsk, Gmina Słupsk, Ustka, Gmina Ustka, Gmina Kobylnica, Gmina Bytów
 
 ![MapChart_Map](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/assets/39121665/bbdc4a44-7a2b-4862-b271-5bf6bd8c3cda)
 
