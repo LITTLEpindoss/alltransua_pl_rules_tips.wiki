@@ -19,5 +19,6 @@ Krzysztof | https://alltransua.com/profile/1194 | Redaktor | Dolnośląskie
 Karol | https://alltransua.com/profile/1269 | Redaktor | Kędzierzyn-Koźle
 Bartosz | https://alltransua.com/profile/1160 | Redaktor | Słupsk, Gmina Słupsk, Ustka, Gmina Ustka, Gmina Kobylnica, Gmina Bytów
 
-![MapChart_Map](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/assets/39121665/bbdc4a44-7a2b-4862-b271-5bf6bd8c3cda)
+![MapChart_Map](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/assets/39121665/f339a769-21d4-44b7-8bc1-96ba170f83c3)
+
 
