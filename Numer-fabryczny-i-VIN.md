@@ -133,6 +133,26 @@ Miejsca montażu są oznaczone 11. znakiem kodu VIN
 - 2 - BYD Coach & Bus LLC
 - 5 - BYD Electric Bus & Truck Hungary Kft.
 
+### (Alexander) Denis Dart
+
+Dennis Dart [all models]
+   
+→ Dennis Dart 
+→ Dennis Dart MPD 
+→ Dennis Dart SLF  
+→ Dennis Dart SPD 
+
+→ Alexander Dennis Dart [all models] 
+→ → Alexander Dennis Dart MPD 
+→ → Alexander Dennis Dart SLF 
+→ → Alexander Dennis Dart SPD
+
+→ TransBus Dart SLF
+
+Proszę zwrócić uwagę na zmianę nazwy producenta! Jest to „Dennis” w 2001 r., „TransBus” w latach 2001–2004 i „Alexander Dennis” w latach 2004–2008.
+
+Nadwozia tych podwozi są nadal w przygotowaniu (np. Plaxton Pointer 2).
+
 ## Podwozie i nadwozie
 
 Określenie tych parametrów jest charakterystyczne np. dla:
