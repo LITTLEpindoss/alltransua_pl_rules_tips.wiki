@@ -1,3 +1,18 @@
+## Ogólne informacje
+
+Co to jest WMI?
+
+To skrót od Światowego Identyfikatora Producenta. Pierwsze trzy symbole VIN są przypisane do WMI. Mniejsze firmy, które produkują mniej niż 1000 pojazdów rocznie, zwykle nie mają dedykowanej usługi WMI. Zamiast tego „9” byłoby używane jako trzeci symbol, a symbole od 12 do 14 identyfikowałyby producenta: WMIxxxxxxxxYYYxxx.
+
+Co to jest numer seryjny?
+
+Zwykle (ale nie zawsze!) jest on kodowany w postaci sześciu ostatnich symboli kodu VIN. Jeśli numer seryjny zaczyna się od „0”, upuszczamy go do bazy danych, ponieważ w przeciwnym razie listy mogłyby zostać niepoprawnie posortowane.
+Uwaga! Jeżeli do oznaczenia producenta zastosowano symbole 12–14, wówczas numer seryjny koduje się symbolami 15–17.
+
+Co to jest fabryka?
+
+Fabryki są zwykle kodowane za pomocą 11. symbolu VIN i używane do wskazania, gdzie dokładnie wyprodukowano pojazd. Zwróć uwagę, że nie jest to to samo, co producent i w wielu przypadkach może się różnić. Samego producenta można zidentyfikować jedynie poprzez WMI. Tutaj możesz zobaczyć niektóre oznaczenia fabryczne największych producentów, z którymi często możesz się spotkać.
+
 ## Numer fabryczny
 
 ### MAN
@@ -24,7 +39,7 @@ Kod WMI - WV1
 
 Miejsca montażu są oznaczone 11. znakiem kodu VIN
 
-WV1________?______
+WV1xxxxxxxYxxxxxx
 
 - H - Volkswagenwerk Hannover
 - 6 - Mercedes-Benz Werk Düsseldorf
@@ -37,7 +52,7 @@ Kod WMI - WAG
 
 Miejsca montażu są oznaczone 11. znakiem kodu VIN
 
-WAG_______?______
+WAGxxxxxxxYxxxxxx
 
 - S - NEOPLAN Bus GmbH, Stuttgart (do 2003 r.)
 - P - NEOPLAN Bus GmbH, Pilsting (do 2003 r.)
@@ -57,7 +72,7 @@ Kod WMI - WMA
 
 Miejsca montażu są oznaczone 11. znakiem kodu VIN
 
-WMA_______?______
+WMAxxxxxxxYxxxxxx
 
 - B, C, G, H, J, S, W - MAN Truck & Bus Standort Salzgitter
 - F, R - MAN Bus Sp. z o.o.
@@ -72,40 +87,39 @@ Dodatkowa informacja na [stronie](http://buspilotin.com/index.php/man/man-vin)
 
 ### Mercedes
 
-#### Setra
-
-Kod WMI - WKK:
-- Daimler Buses GmbH
-
-Kod WMI - VS9:
-- Daimler Buses España, S.A.U.
-
-Kod WMI - VF9:
-- Daimler Buses France SASU
-
-#### EvoBus GmbH
-
 Przydatny link - [lista modeli autobusów Mercedes](https://lexikom.org/listen/daimler-baumusterliste/)
 
-Kod WMI - WEB
-W przypadku Citaro i Conecto miejsce montażu można określić na podstawie 11. i 12. znaku kodu VIN
+#### Daimler Buses GmbH
 
-WEB_______??_____
+Kod WMI:
+- WKK
+- WEB
 
-- 30xxxxx - EvoBus GmbH
-- 31xxxxx - EvoBus GmbH
-- 37xxxxx - EvoBus GmbH
-- 32xxxxx - Mercedes-Benz Türk A.Ş.
-- 34xxxxx - Mercedes-Benz Türk A.Ş.
-- 06xxxxx - EvoBus France S.A.S.U
+Miejsce montażu można określić na podstawie 12. znaku kodu VIN
+
+WEBxxxxxxxxYxxxxx / WKKxxxxxxxxYxxxxx
+
+- 0, 1, 7 - Daimler Buses GmbH
+- 2, 4, 8 - Mercedes-Benz Türk A.Ş.
+- 6 - Daimler Buses France SASU
+
+#### Daimler Buses España, S.A.U.
+
+Kod WMI - VS9
+
+#### Daimler Buses France SASU
+
+Kod WMI - VF9
 
 #### Mercedes-Benz Group AG
 
-Kod WMI - WDB
+Kod WMI:
+- WDB
+- W1V
 
 Miejsca montażu są oznaczone 11. znakiem kodu VIN
 
-WDB________?______
+WDBxxxxxxxYxxxxxx / W1VxxxxxxxYxxxxxx
 
 - 5, P, R, S - Mercedes-Benz Werk Düsseldorf
 - 9, N - Mercedes-Benz Ludwigsfelde GmbH
@@ -116,7 +130,7 @@ Kod WMI - VNE
 
 Miejsca montażu są oznaczone 11. znakiem kodu VIN
 
-VNE________?______
+VNExxxxxxxYxxxxxx
 
 - 0 - IVECO France SAS
 - M - Iveco Czech Republic, a. S.
@@ -127,31 +141,15 @@ Informacje o rozkodowaniu VIN można znaleźć na [stronie](https://autobus-vin.
 
 ### BYD
 
+Kod WMI - LC0
+
 Miejsca montażu są oznaczone 11. znakiem kodu VIN
+
+LC0xxxxxxxYxxxxxx
 
 - 0, 1, 3, 4, 7 - BYD Automobile Industry Co., Ltd.
 - 2 - BYD Coach & Bus LLC
 - 5 - BYD Electric Bus & Truck Hungary Kft.
-
-### (Alexander) Denis Dart
-
-Dennis Dart [all models]
-   
-→ Dennis Dart 
-→ Dennis Dart MPD 
-→ Dennis Dart SLF  
-→ Dennis Dart SPD 
-
-→ Alexander Dennis Dart [all models] 
-→ → Alexander Dennis Dart MPD 
-→ → Alexander Dennis Dart SLF 
-→ → Alexander Dennis Dart SPD
-
-→ TransBus Dart SLF
-
-Proszę zwrócić uwagę na zmianę nazwy producenta! Jest to „Dennis” w 2001 r., „TransBus” w latach 2001–2004 i „Alexander Dennis” w latach 2004–2008.
-
-Nadwozia tych podwozi są nadal w przygotowaniu (np. Plaxton Pointer 2).
 
 ## Podwozie i nadwozie
 
@@ -159,3 +157,5 @@ Określenie tych parametrów jest charakterystyczne np. dla:
 - Skandynawskie podwozia i autobusy
 - autobusy na podwoziach samochodów dostawczych (Sprinter, Crafter, TGE) oraz ciężarowych
 - inne indywidualne przypadki, w których numer podwozia/nadwozia jest wskazany oddzielnie
+
+W większości takich przypadków VIN jest od podwozia, a pojazd ma osobny numer fabryczny.
