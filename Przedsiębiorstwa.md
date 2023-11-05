@@ -30,8 +30,8 @@ W przypadku agencji turystycznych, przewoźników międzynarodowych i im podobny
 
 Rozważmy przypadek warunkowego PKM Katowice, który nadal obejmuje zajezdnie na Mickiewicza i Zawodzie. W zeszłym czasie te oddziały należały np. do WPK.
 
-Jeżeli w takim przypadku jest maszyna, która należała do WPK i była przydzielona do zajezdni Mickiewicza, to my przypisujemy jej do zajezdni Mickiewicza w PKM Katowice.
-Przedsiębiorstwa historycznychne dodajemy do bazy w przypadku, gdy jeden z ich oddziałów przestał istnieć w czasie istnienia tej firmy. Inaczej po prostu opisujemy jego historię w opisie zajezdni (tak jak w przypadku WPK, tym bardziej, że obecnie jego zajezdni należą do wielu różnych firm). W przypadku, gdy przedsiębiorstwo de-facto zmienia nazwę (nawet z powodów politycznych, takich jak okupacja), taką historię można zapisać nawet w firmie macierzystej (a nie w każdym zajezdni osobno).
+Jeżeli w takim przypadku jest pojazd, który należał do WPK i był przydzielony do zajezdni Mickiewicza, to my przypisujemy jej do zajezdni Mickiewicza w PKM Katowice.
+Przedsiębiorstwa historyczne dodajemy do bazy w przypadku, gdy jeden z ich oddziałów przestał istnieć w czasie istnienia tej firmy. Inaczej po prostu opisujemy jego historię w opisie zajezdni (tak jak w przypadku WPK, tym bardziej, że obecnie jego zajezdni należą do wielu różnych firm). W przypadku, gdy przedsiębiorstwo de-facto zmienia nazwę (nawet z powodów politycznych, takich jak okupacja), taką historię można zapisać nawet w firmie macierzystej (a nie w każdym zajezdni osobno).
 
 ## Nazwy
 
