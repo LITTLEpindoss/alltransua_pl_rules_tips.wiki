@@ -42,7 +42,7 @@ Przedsiębiorstwa historyczne dodajemy do bazy w przypadku, gdy jeden z ich oddz
 * Krótka nazwa - nazwa, która będzie używana głównie w historii profilu pojazdu. Z jednej strony powinna być krótką, az drugiej w pełni opisywać firmę/oddział. Przykłady:
     * Dla Przedsiębiorstwa Komunikacji Miejskiej Sp. z o.o. (w Sosnowcu) - PKM - bez nazwy miasta, gdyż będzie ona wpisana w innej kolumnie tabeli
     * Dla Zajezdni „Zagórze” (część PKMu Sosnowiec) - „Zagórze” - bez nazwy firmy ze względu na unikalność nazwy
-    * Dla Oddziału Sosnowiec (część PKSu Grodisk M.) - PKS Grodzisk M. Sosnowiec - z nazwą firmy i miasta ponieważ: 1) w Sosnowcu istnieje kilka jednostek z nazwą "Oddział Sosnowiec"; 2) PKS Grodzisk M. może mieć kilka nienazwanych oddziałów typu "Oddział xxx"
+    * Dla Oddziału Sosnowiec (część PKSu Grodisk M.) - PKS Grodzisk M. o. Sosnowiec - z nazwą firmy i miasta ponieważ: 1) w Sosnowcu istnieje kilka jednostek z nazwą "Oddział Sosnowiec"; 2) PKS Grodzisk M. może mieć kilka nienazwanych oddziałów typu "Oddział xxx"
 * Znak towarowy - nazwa lub znak towarowy, pod którym ta firma działa. Np. może dotyczyć podwykonawców Flixbusa, którzy działają głównie lub tylko pod tą międzynarodową marką.
 
 ## Sortownaie i opis
