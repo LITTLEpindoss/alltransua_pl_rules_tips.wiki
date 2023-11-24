@@ -18,7 +18,7 @@ Zbiór zasad i wskazówek dotyczących prowadzenia bazy danych i atrybucji zdję
 
 Na tej stronie mamy pełną geografię Polski. Dzieli się na trzy poziomy główne i jeden dodatkowy - kraj, województwa, miasta/gminy i miejsca wykonywania zdjęć. Gmina lub miasto to najniższy poziom w podstawowej hierarchii.
 
-  
+<br/>
 
 
 W przypadku gminy, miejscowości powinniśmy podać w miejscu wykonywania zdjęcia, natomiast w przypadku miasta dzielnicy w ogóle nie określamy. Miasta i gminy miejskie są nazywane tak jak jest. Gminy miejsko-wiejskie i wiejskie mają na początku słowo „Gmina”.
