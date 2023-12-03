@@ -54,14 +54,14 @@ Miejsca montażu są oznaczone 11. znakiem kodu VIN
 
 WAGxxxxxxxYxxxxxx
 
-- S - NEOPLAN Bus GmbH, Stuttgart (do 2003 r.)
-- P - NEOPLAN Bus GmbH, Pilsting (do 2003 r.)
-- B - NEOPLAN Bus GmbH, Berlin (do 2003 r.)
-- N - NEOPLAN Bus GmbH, Plauen (do 2003 r.)
-- 3 - NEOPLAN Bus GmbH, Stuttgart (od 2003)
-- 4 - NEOPLAN Bus GmbH, Pilsting (od 2003)
-- 5 - NEOPLAN Bus GmbH, Plauen (od 2003)
-- 6 - Tovarna Vozil Maribor (od 2003)
+- S - NEOPLAN Bus GmbH, Stuttgart
+- P - NEOPLAN Bus GmbH, Pilsting
+- B - NEOPLAN Bus GmbH, Berlin
+- N - NEOPLAN Bus GmbH, Plauen
+- 3 - NEOPLAN Bus GmbH, Stuttgart
+- 4 - NEOPLAN Bus GmbH, Pilsting
+- 5 - NEOPLAN Bus GmbH, Plauen
+- 6 - Tovarna Vozil Maribor
 - B, C, G, H, J, S, W - MAN Truck & Bus Standort Salzgitter
 - R - MAN Bus Sp. z o.o.
 - T - MAN Türkiye A.Ş.
