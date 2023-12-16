@@ -4,8 +4,8 @@ Denys | https://alltransua.com/profile/30 | Administrator | +
 Dmytro | https://alltransua.com/profile/507 | Fotomoderator | +
 Wadym | https://alltransua.com/profile/526 | Redaktor | +
 Oleh | https://alltransua.com/profile/404 | Redaktor | +
+Michał | https://alltransua.com/profile/985 | Redaktor | +
 Jacek | https://alltransua.com/profile/457 | Redaktor | Mazowieckie, Lubelskie
-Michał | https://alltransua.com/profile/985 | Redaktor | Mazowieckie, Pomorskie
 Michał | https://alltransua.com/profile/986 | Redaktor | Zachodnio-pomorskie, Zielona Góra
 Matthew | https://alltransua.com/profile/994 | Redaktor | Mazowieckie
 Sebastian | https://alltransua.com/profile/996 | Redaktor | Kujawsko-pomorskie
