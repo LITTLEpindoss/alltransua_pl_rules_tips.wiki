@@ -132,8 +132,9 @@ Miejsca montażu są oznaczone 11. znakiem kodu VIN
 
 VNExxxxxxxYxxxxxx
 
-- 0 - IVECO France SAS
-- M - Iveco Czech Republic, a. S.
+- 0 - IVECO France Annonay
+- 6 - Irisbus Italia S.p.A. Stabilimento Valle Ufita
+- M - Iveco Czech Republic, a. s.
 
 ### Solaris
 
