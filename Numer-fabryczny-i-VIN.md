@@ -1,5 +1,7 @@
 ## Ogólne informacje
 
+Tutaj jest podane tłumaczenie [tej strony](https://alltransua.com/page/plants)
+
 Co to jest WMI?
 
 To skrót od Światowego Identyfikatora Producenta. Pierwsze trzy symbole VIN są przypisane do WMI. Mniejsze firmy, które produkują mniej niż 1000 pojazdów rocznie, zwykle nie mają dedykowanej usługi WMI. Zamiast tego „9” byłoby używane jako trzeci symbol, a symbole od 12 do 14 identyfikowałyby producenta: WMIxxxxxxxxYYYxxx.
