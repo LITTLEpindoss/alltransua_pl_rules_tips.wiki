@@ -136,6 +136,20 @@ VNExxxxxxxYxxxxxx
 - 6 - Irisbus Italia S.p.A. Stabilimento Valle Ufita
 - M - Iveco Czech Republic, a. s.
 
+### VDL Bus & Coach B.V.
+
+Kod WMI - XNL
+
+Miejsca montażu są oznaczone 11. znakiem kodu VIN
+
+XNLxxxxxxxYxxxxxx
+
+- B - VDL Bus Heerenveen B.V.
+- C - VDL Bus Roeselare NV
+- D - VDL Bus Valkenswaard B.V.
+- E - VDL Bus Modules B.V.
+- F - VDL Bus Venlo B.V.
+
 ### Solaris
 
 Informacje o rozkodowaniu VIN można znaleźć na [stronie](https://autobus-vin.fandom.com/pl/wiki/Solaris)
@@ -152,6 +166,18 @@ LC0xxxxxxxYxxxxxx
 - 2 - BYD Coach & Bus LLC
 - 5 - BYD Electric Bus & Truck Hungary Kft.
 
+### Ford-Werke GmbH
+
+Kod WMI - WF0
+
+Miejsca montażu są oznaczone 8. znakiem kodu VIN
+
+WF0xxxxYxxxxxxxxx
+
+- B - Genk Body & Assembly
+- D - Ford Motor Company Ltd.
+- T - Ford Otomotiv Sanayi A.Ş.
+
 ## Podwozie i nadwozie
 
 Określenie tych parametrów jest charakterystyczne np. dla:
@@ -160,3 +186,55 @@ Określenie tych parametrów jest charakterystyczne np. dla:
 - inne indywidualne przypadki, w których numer podwozia/nadwozia jest wskazany oddzielnie
 
 W większości takich przypadków VIN jest od podwozia, a pojazd ma osobny numer fabryczny.
+
+## Dodatkowe notatki
+
+### Plaxton
+
+The following chassis have been added:
+
+- Dennis Dart [all models]
+   - Dennis Dart 
+   - Dennis Dart MPD 
+   - Dennis Dart SLF  
+   - Dennis Dart SPD 
+
+- Alexander Dennis Dart [all models] 
+   - Alexander Dennis Dart MPD 
+   - Alexander Dennis Dart SLF 
+   - Alexander Dennis Dart SPD
+
+- TransBus Dart SLF
+
+The following models have been added:
+
+- Plaxton Pointer [all models]
+   - Plaxton Pointer
+   - Plaxton Pointer 2
+   - Transbus Pointer
+   - Alexander Dennis Pointer  
+
+Please, bear in mind that 1989–1991 Pointers were manufactured by Reeve Burgess. They are branded accordingly in the database.
+
+Transbus Pointer and Alexander Dennis Pointer are essentially Pointer 2 after changes in the corporate structure of the manufacturer.
+
+Please, mind the manufacturer name change! It's "Dennis" by 2001, "TransBus" in 2001–2004, and "Alexander Dennis" in 2004–2008.
+
+Bodies for these chassis are still in progress.
+
+### VDL Citea
+
+The chassis is entered in the appropriate field:
+
+- for LLE-99/120/127 it is VDL SB 200
+- for CLE/SLE-120/129 and CLF/SLF-120 Hybrid — VDL SB 230
+- for CLF/SLF-120 — VDL SB 260
+- for CLE/XLE-137/145 - VDL SBR 230
+
+This is already in the description of the respective models, but until they don't have pages, refer to this comment.
+
+At the same time, the VIN of all buses with WMI XNL belongs to the bus itself, so it fits exactly in the VIN field — not in the chassis number.
+
+Serial number is not taken from VIN - they, like previous Ambassador models, are written on the plate separately. On the left, the row is either the fifth from the top or the second from the bottom, depending on the "generation" of the plate. The recording format also varies, but most often it is identical to the format in Ambassadors. If possible, pay attention - it is better to see once than to read a hundred times.
+
+The paragraph about serial number applies to anything with the VIN XNL*.
