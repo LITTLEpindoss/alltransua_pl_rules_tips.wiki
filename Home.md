@@ -44,7 +44,7 @@ odpowiedź
 
 Skopiuj link nie do strony, ale do samego obrazka (kliknij na "otwórz obraz w nowej karcie"). Obraz zostanie automatycznie skompresowany do rozmiaru 1000px i wyświetlony w poście (w miejscu, w którym wkleisz go w tekście ). Możesz wstawić dowolną liczbę takich obrazów.
 
-- tabela:
+- tabela
 
 ```
 | No | Nazwa trasy | Schemat | Harmonogram | Status | kstat | Zdjęcia | Przewoźnik |
