@@ -20,11 +20,15 @@ Text na stronie alltransua.com częściowo można formatować za pomocą Markdow
 
 Do tworzenia użyj następujących narzędzi:
 
+- cytat w komentarzu (nie zapominaj o pustym wierszu po cytacie)
+
 ```
 > cytat
 
 odpowiedź
 ```
+
+- podtytuł, link, pogrubiony tekst, kursywa, link do zdjęcia
 
 ```
 ## Podtytuł
