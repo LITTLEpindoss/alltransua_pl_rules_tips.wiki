@@ -85,7 +85,7 @@ Tworzymy nowy rekord profilu w przypadku zmiany stanu na:
 Weźmy na przykład tego Mercedesa z „bogatą” historią:
 - początkowo pracował w zajezdni autobusowej bydgoskiego MPK
 - następnie został przeniesiony do innej firmy (Kłosok) - powstał nowy rekord w żorowskiej zajezdni Kłoska; bydgoski wpis zmienił kolor na granatowy (Zmiana miasta lub przedsiębiorstwa)
-- po tym Kołosok przestawił ten samochód do zabrzańskiej zajezdni (w Zabrzu powstał nowy rekord) a żorowski rekord zmienił kolor na niebieski (Przekazany w ramach przedsiębiorstwa)
+- po tym Kłosok przestawił ten samochód do zabrzańskiej zajezdni (w Zabrzu powstał nowy rekord) a żorowski rekord zmienił kolor na niebieski (Przekazany w ramach przedsiębiorstwa)
 - w czasie pobytu autobusu w Zabrzu on zmienił swój numer, tj. został przenumerowany w ramach oddziału (Zmiana danych w ramach oddziału); rekord ze starym numerem zmienił kolor na turkusowy i powstał nowy rekord z nowym numerem
 - itd...
 
