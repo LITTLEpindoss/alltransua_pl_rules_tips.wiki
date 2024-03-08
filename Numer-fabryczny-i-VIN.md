@@ -126,6 +126,14 @@ WDBxxxxxxxYxxxxxx / W1VxxxxxxxYxxxxxx
 - 5, P, R, S - Mercedes-Benz Werk Düsseldorf
 - 9, N - Mercedes-Benz Ludwigsfelde GmbH
 
+### Ikarus
+
+WMI TRA: Ikarus Karosszéria-és Járműgyár
+WMI TS9 156: Ikarus Egyedi Kft.
+WMI TSB: Ikarusbus Járműgyártó Rt.
+WMI TSE: Ikarus Egyedi Autobuszgyar Kft.
+WMI TT9 123: Ikarus Járműtechnika Kft.
+
 ### IVECO France / Irisbus:
 
 Kod WMI - VNE
