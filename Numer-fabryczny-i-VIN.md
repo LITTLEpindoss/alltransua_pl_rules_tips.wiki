@@ -188,6 +188,17 @@ WF0xxxxYxxxxxxxxx
 - D - Ford Motor Company Ltd.
 - T - Ford Otomotiv Sanayi A.Ş.
 
+### New Flyer Industries Canada ULC
+
+Kod WMI - 2FY
+
+Miejsca montażu są oznaczone 11. znakiem kodu VIN
+
+2FYxxxxxxxYxxxxxx
+
+- A, D, E, P - New Flyer Industries Canada ULC
+- B, C, F, U - New Flyer of America Inc.
+
 ## Podwozie i nadwozie
 
 Określenie tych parametrów jest charakterystyczne np. dla:
