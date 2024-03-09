@@ -4,16 +4,16 @@ Tutaj jest podane tłumaczenie [tej strony](https://alltransua.com/page/plants)
 
 Co to jest WMI?
 
-To skrót od Światowego Identyfikatora Producenta. Pierwsze trzy symbole VIN są przypisane do WMI. Mniejsze firmy, które produkują mniej niż 1000 pojazdów rocznie, zwykle nie mają dedykowanej usługi WMI. Zamiast tego „9” byłoby używane jako trzeci symbol, a symbole od 12 do 14 identyfikowałyby producenta: WMIxxxxxxxxYYYxxx.
+To skrót od Światowego Identyfikatora Producenta. Pierwsze trzy znaki numeru VIN jednoznacznie identyfikują producenta pojazdu za pomocą Światowego Identyfikatora Producenta lub kodu WMI.  Producent, który produkuje mniej niż 1000 pojazdów rocznie, używa cyfry "9" jako trzeciej cyfry oraz 12., 13. i 14. pozycji numeru VIN jako drugiej części identyfikacji.: WMIxxxxxxxxYYYxxx.
 
-Co to jest numer seryjny?
+Co to jest numer seryjny/fabryczny?
 
 Zwykle (ale nie zawsze!) jest on kodowany w postaci sześciu ostatnich symboli kodu VIN. Jeśli numer seryjny zaczyna się od „0”, upuszczamy go do bazy danych, ponieważ w przeciwnym razie listy mogłyby zostać niepoprawnie posortowane.
 Uwaga! Jeżeli do oznaczenia producenta zastosowano symbole 12–14, wówczas numer seryjny koduje się symbolami 15–17.
 
-Co to jest fabryka?
+Co to jest fabryka/miejsce składania?
 
-Fabryki są zwykle kodowane za pomocą 11. symbolu VIN i używane do wskazania, gdzie dokładnie wyprodukowano pojazd. Zwróć uwagę, że nie jest to to samo, co producent i w wielu przypadkach może się różnić. Samego producenta można zidentyfikować jedynie poprzez WMI. Tutaj możesz zobaczyć niektóre oznaczenia fabryczne największych producentów, z którymi często możesz się spotkać.
+Fabryki są zwykle (ale nie zawsze) kodowane za pomocą 11. symbolu VIN i używane do wskazania, gdzie dokładnie wyprodukowano pojazd. Zwróć uwagę, że nie jest to to samo, co producent i w wielu przypadkach może się różnić. Samego producenta można zidentyfikować jedynie poprzez WMI. Tutaj możesz zobaczyć niektóre oznaczenia fabryczne największych producentów, z którymi często możesz się spotkać.
 
 ## Numer fabryczny
 
