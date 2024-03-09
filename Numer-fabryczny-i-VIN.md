@@ -85,7 +85,7 @@ WMAxxxxxxxYxxxxxx
 - 4 - NEOPLAN Bus GmbH, Pilsting
 - 5 - NEOPLAN Bus GmbH, Plauen
 
-Dodatkowa informacja na [stronie](http://buspilotin.com/index.php/man/man-vin)
+Dodatkowa informacja na [stronie](http://buspilotin.com/index.php/man/fahrzeug-identifizierungsnummer)
 
 ### Mercedes
 
