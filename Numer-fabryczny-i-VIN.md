@@ -17,7 +17,7 @@ Fabryki są zwykle (ale nie zawsze) kodowane za pomocą 11. symbolu VIN i używa
 
 ## Numer fabryczny
 
-### MAN
+### MAN/Neoplan
 
 W przypadku MANów numer fabryczny jest osbnym znaczeniem które można zobaczyć na tablice fabrycznej lub znaleźć w specjalnym programie (na przykład MANtis). Na stronie internetowej podajemy numer fabryczny bez numeru modelu (262 zamiast 19C0262)
 
