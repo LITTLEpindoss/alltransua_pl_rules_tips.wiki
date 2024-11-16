@@ -16,7 +16,7 @@ Jarek | https://alltransua.com/profile/512 | Redaktor | Wrocław
 Maciej | https://alltransua.com/profile/1101 | Redaktor | Mazowieckie, Łódzkie
 Krzysztof | https://alltransua.com/profile/1181 | Redaktor | Włocławek, Warszawa, Otwock
 Krzysztof | https://alltransua.com/profile/1194 | Redaktor | Dolnośląskie
-Karol | https://alltransua.com/profile/1269 | Redaktor | Łódzkie
+Karol | https://alltransua.com/profile/1269 | Redaktor | Opolskie
 Bartosz | https://alltransua.com/profile/1160 | Redaktor | Pomorskie
 Marco | https://alltransua.com/profile/1232 | Redaktor | Śląskie
 
