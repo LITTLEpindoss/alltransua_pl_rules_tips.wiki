@@ -33,12 +33,10 @@ W przypadku klasycznego metra stacja końcowa jest wskazana jak zwykle, na przyk
     * Gliwice Centrum Przesiadkowe
     * pętla „Dworzec PKP”
 
-Jeżeli pojazd jest fotografowany na terenie gminy:
-* jeśli jest to jej centralna osada (miasto/wieś/miejscowość), NIE podajemy jej nazwy w miejscu fotografowania
-* jeśli jest to inna osada (miejscowość) to zaznaczamy ją na początku miejsca strzelania; nazwa ulicy lub drogi są pisane po przecinku po nazwie miejscowości
+Jeżeli pojazd jest fotografowany na terenie gminy, to we wszystkich przypadkach zaznaczamy nazwę miejscowości na początku miejsca strzelania; nazwa ulicy lub drogi są pisane po przecinku po nazwie miejscowości.
 
 Przykład (część w kwadratowych nawiasach to nazwa jednostki administracyjnej, a po nich - miejsce strzelania):
-* [Gmina Jelcz-Laskowice,] ulica Mieszka I
+* [Gmina Jelcz-Laskowice,] Jelcz-Laskowice, ulica Mieszka I
 * [Gmina Jelcz-Laskowice,] Minkowice Oławskie, ulica Makowa
 
 Jeżeli w jednej osadzie (zwykle w dużych miastach) jest kilka ulic o tych samych nazwach, to po ich nazwach podajemy w nawiasie nazwę dzielnicy:
