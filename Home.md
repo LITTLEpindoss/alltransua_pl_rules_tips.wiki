@@ -1,4 +1,6 @@
-Zbiór zasad i wskazówek dotyczących prowadzenia bazy danych i atrybucji zdjęć Polski w serwisie Alltransua
+Zbiór zasad i wskazówek dotyczących prowadzenia bazy danych i atrybucji zdjęć Polski w serwisie Alltransua.
+
+English version here: https://docs.google.com/document/d/1DlZB5WO4BCINRcXnnu4AMTfRVeI-OP1uy0P_JVuHTo0
 
 ## Treść repo
 
