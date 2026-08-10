@@ -63,3 +63,7 @@ Sortowanie:
 Przestrzeganie tej zasady nie jest ścisłe iw niektórych przypadkach lokalni redaktorzy mogą stworzyć własną hierarchię, ale na przyszłość dobrze byłoby mieć wspólną hierarchię w całym kraju.
 
 W opisie możesz umieścić dowolne informacje związane z firmą lub działem - adres, historię, założyciela itp.
+
+## Grupy przedsiębiorstw
+
+To-do
