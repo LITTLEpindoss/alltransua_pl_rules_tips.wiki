@@ -108,3 +108,7 @@ W przypadku zdjęć metra i pojazdów kolejowych w polu „trasa” należy poda
 (7.9.) Opis zdjęcia jest opcjonalny, ale często jest przydatnym elementem. Opis musi być sporządzony w języku lokalnym lub angielskim, dopuszcza się również powielenie opisu w innym języku. Staraj się unikać zbyt długich opisów, które są trudne do odczytania - często lepiej przenieść większość tego tekstu do pierwszego komentarza, aktywując ten element poniżej.
 
 (7.10.) Jeśli zdjęcie nie zostało zrobione przez Ciebie, zaznacz to. W polu „nazwisko autora” wpisz autora lub osobę, która jest właścicielem zdjęcia (jeśli jest to osoba prawna, podaj ją). Hiperłącza i inne odniesienia powinny być wskazane w opisie zdjęcia, a nie w tym polu.
+
+## Tagi
+
+To-do
