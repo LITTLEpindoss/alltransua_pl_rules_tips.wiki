@@ -1,7 +1,7 @@
 Imię | Profil | Stanowisko | Lokacje
 -- | -- | -- | --
 Denys | https://alltransua.com/profile/30 | Administrator | +
-Dmytro | https://alltransua.com/profile/507 | Fotomoderator | +
+Dmytro | https://alltransua.com/profile/507 | Fotomoderator | -
 Wadym | https://alltransua.com/profile/526 | Redaktor | +
 Oleh | https://alltransua.com/profile/404 | Redaktor | +
 Michał | https://alltransua.com/profile/985 | Redaktor | +
