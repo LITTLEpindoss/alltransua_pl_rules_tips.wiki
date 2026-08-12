@@ -67,3 +67,12 @@ Wpis (w profilu) - podmiot, który reprezentuje ważny moment w historii pojazdu
 ## Źródła informacji
 
 Znajdziesz [tutaj](./Źródła-informacji)
+
+## Todo
+
+Pages or topics to be added or described
+1. Rented status
+2. Tags
+3. Line networks and transport authorities
+4. Company details, history and owners. Company groups
+5. Community and forum
