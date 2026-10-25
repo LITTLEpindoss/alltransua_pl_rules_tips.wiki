@@ -19,8 +19,8 @@ Krzysztof | https://alltransua.com/profile/1194 | Redaktor | Dolnośląskie
 Karol | https://alltransua.com/profile/1269 | Redaktor | Opolskie
 Bartosz | https://alltransua.com/profile/1160 | Redaktor | Pomorskie
 Marco | https://alltransua.com/profile/1232 | Redaktor | Śląskie
-
-
-![MapChart_Map](https://github.com/LITTLEpindoss/alltransua_pl_rules_tips/assets/39121665/f339a769-21d4-44b7-8bc1-96ba170f83c3)
+Esia | https://alltransua.com/profile/646 | Redaktor | Małopolskie
+Jakub | https://alltransua.com/profile/3382 | Redaktor | Elbląg, gmina Tolkmicko, gmina Milejewo
+Denys | https://alltransua.com/profile/599 | Redaktor | Nowy Sącz, Limanowa, Gorlice, Gmina Łososina Dolna, Gmina Kamionka Wielka, Gmina Podegrodzie, Gmina Korzenna, Gmina Gródek Nad Dunajcem, Gmina Krynica-Zdrój, Gmina Muszyna, Gmina Kamienica, Gmina Limanowa, Gmina Chelmiec, Gmina Grybów, Gmina Bobowa
 
 
