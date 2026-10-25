@@ -10,7 +10,7 @@ Jacek | https://alltransua.com/profile/457 | Redaktor | +
 Michał | https://alltransua.com/profile/986 | Redaktor | Zachodnio-pomorskie, Zielona Góra
 Matthew | https://alltransua.com/profile/994 | Redaktor | Mazowieckie
 Sebastian | https://alltransua.com/profile/996 | Redaktor | Kujawsko-pomorskie
-Sylwester | https://alltransua.com/profile/998 | Redaktor | Lubelskie, Śląskie, Andrychów, Bydgoszcz, Tczew, Olsztyn, Gdynia, Grudziądz, Kraków, Radom
+Sylwester | https://alltransua.com/profile/998 | Redaktor | +
 Stas | https://alltransua.com/profile/569 | Redaktor | Kraków, Tychy
 Jarek | https://alltransua.com/profile/512 | Redaktor | Wrocław
 Maciej | https://alltransua.com/profile/1101 | Redaktor | Mazowieckie, Łódzkie
